@@ -9,18 +9,13 @@
 [![Release](https://img.shields.io/github/v/release/sek302/IconFix?label=release&color=8b5cf6)](https://github.com/sek302/IconFix/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/sek302/IconFix/total?color=06b6d4)](https://github.com/sek302/IconFix/releases)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
+<br />
+![C#](https://img.shields.io/badge/C%23-12-239120?logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-8-512bd4?logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/UI-WPF-5c2d91)
+![AI assisted](https://img.shields.io/badge/AI--assisted-Claude-d97757)
 
 [Türkçe](#türkçe) · [English](#english)
-
-<br />
-
-<img src="docs/screenshots/main.png" alt="IconFix" width="860" />
-
-<br /><br />
-
-<img src="docs/screenshots/extras.png" alt="Ek Özellikler / Extra Features" width="420" />
-&nbsp;
-<img src="docs/screenshots/settings.png" alt="Ayarlar / Settings" width="420" />
 
 </div>
 
@@ -63,6 +58,21 @@ En son sürümü **[Releases sayfasından](https://github.com/sek302/IconFix/rel
 4. Masaüstü kısayolu yeni simgeyle oluşturulur veya güncellenir.
 
 İlk simge aramasında uygulama ücretsiz bir API anahtarı ister ve bunu birkaç adımda nasıl alacağınızı gösterir.
+
+### Teknik detaylar
+
+- **Dil ve çatı:** C# 12, .NET 8 ve WPF (Windows Presentation Foundation).
+- **Mimari:** MVVM düzeni; modeller, servisler, görünüm modelleri ve görünümler ayrı katmanlarda. Her başlatıcı ortak bir platform arayüzüyle eklenir, yeni platformlar kolayca eklenebilir.
+- **Bağımlılıklar:** Görüntü dönüştürme (WebP, AVIF) için Magick.NET dışında harici paket yok.
+- **Kısayollar:** Saf Windows `.lnk` kısayolları; oyun yine Steam, Epic Games gibi kendi başlatıcısı üzerinden açılır.
+- **Simgeler:** Her simge 256, 64, 48, 32 ve 16 px boyutlarını içeren tek bir `.ico` dosyası olarak oluşturulur.
+- **Arayüz:** Özel çerçevesiz pencere, koyu ve açık tema, anında değişen Türkçe/İngilizce dil desteği.
+- **Dağıtım:** Kendi içinde .NET barındıran (self-contained) 64-bit sürüm, Inno Setup kurulumu ve GitHub Releases üzerinden otomatik güncelleme.
+- **Yapay zeka destekli geliştirme:** IconFix, Anthropic'in yapay zeka asistanı Claude'un desteğiyle geliştirildi. Tasarım kararları, test ve yayın geliştiriciye aittir.
+
+### Gizlilik
+
+Hesap gerekmez. Ayarlarınız ve yüklediğiniz simgeler yalnızca bilgisayarınızda (`%APPDATA%\SteamIconManager`) saklanır. Uygulama internete sadece simge araması, oyun adlarını bulma ve güncelleme kontrolü için bağlanır. Geri bildirim yalnızca siz gönderdiğinizde iletilir.
 
 ### Geri bildirim
 
@@ -107,6 +117,21 @@ Get the latest version from the **[Releases page](https://github.com/sek302/Icon
 4. The desktop shortcut is created or updated with the new icon.
 
 The first time you search for icons, the app asks for a free API key and shows you how to get it in a few steps.
+
+### Technical details
+
+- **Language and framework:** C# 12, .NET 8 and WPF (Windows Presentation Foundation).
+- **Architecture:** MVVM pattern with separate layers for models, services, view models and views. Each launcher plugs in through a shared platform interface, so new platforms are easy to add.
+- **Dependencies:** no external packages except Magick.NET for image conversion (WebP, AVIF).
+- **Shortcuts:** plain Windows `.lnk` shortcuts; games still start through their own launcher, such as Steam or Epic Games.
+- **Icons:** every icon is built as one `.ico` file with 256, 64, 48, 32 and 16 px sizes.
+- **Interface:** custom borderless window, dark and light themes, Turkish/English language switch without restarting.
+- **Distribution:** self-contained 64-bit build, Inno Setup installer and automatic updates through GitHub Releases.
+- **AI-assisted development:** IconFix was built with the help of Claude, the AI assistant by Anthropic. Design decisions, testing and releases are done by the developer.
+
+### Privacy
+
+No account needed. Your settings and uploaded icons stay on your computer (`%APPDATA%\SteamIconManager`). The app only goes online for icon search, looking up game names and checking for updates. Feedback is sent only when you send it.
 
 ### Feedback
 
