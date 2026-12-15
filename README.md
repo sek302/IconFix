@@ -1,2 +1,2 @@
 # IconFix
-Fix your game icons
+Turn Steam and Epic Games desktop shortcuts into real Windows shortcuts with sharp, custom icons.
