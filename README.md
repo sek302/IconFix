@@ -4,27 +4,79 @@
 
 # IconFix
 
-**Fix your game icons**
+**Oyun simgelerini düzelt · Fix your game icons**
 
-[![Latest release](https://img.shields.io/github/v/release/sek302/IconFix?label=release&color=8b5cf6)](https://github.com/sek302/IconFix/releases/latest)
+[![Release](https://img.shields.io/github/v/release/sek302/IconFix?label=release&color=8b5cf6)](https://github.com/sek302/IconFix/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/sek302/IconFix/total?color=06b6d4)](https://github.com/sek302/IconFix/releases)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
 
-**English** · [Türkçe](README.tr.md)
+[Türkçe](#türkçe) · [English](#english)
+
+<br />
+
+<img src="docs/screenshots/main.png" alt="IconFix" width="860" />
+
+<br /><br />
+
+<img src="docs/screenshots/extras.png" alt="Ek Özellikler / Extra Features" width="420" />
+&nbsp;
+<img src="docs/screenshots/settings.png" alt="Ayarlar / Settings" width="420" />
 
 </div>
 
 ---
 
+## Türkçe
+
+Steam ve Epic Games gibi başlatıcılar masaüstüne `.url` kısayolları oluşturur. Windows bu kısayolların simgelerini düzgün ölçekleyemez, bu yüzden simgeler bulanık ya da uyumsuz görünür.
+
+IconFix bu kısayolları gerçek `.lnk` Windows kısayollarına çevirir, net ve yüksek çözünürlüklü simgeler seçmenizi sağlar ve kendi resimlerinizi `.ico` dosyasına dönüştürür. Oyunlarınız yine kendi başlatıcıları üzerinden açılır.
+
+### Özellikler
+
+- **Net masaüstü simgeleri:** bulanık `.url` kısayollarını gerçek `.lnk` kısayollarıyla ve çok boyutlu simgelerle (256, 64, 48, 32, 16 px) değiştirir.
+- **Simge arama:** her oyun için çok sayıda yüksek çözünürlüklü simge arasından tek tıkla seçim yapın.
+- **Kendi resimleriniz:** PNG, JPEG, WebP veya AVIF dosyalarınızı kullanın, IconFix bunları sizin için `.ico` dosyasına çevirir.
+- **Birçok platform:** Steam, Epic Games, GOG, Ubisoft Connect, Amazon Games, EA app ve Rockstar Games. Oyunlar otomatik bulunur, başka bir oyun klasörünü de ekleyebilirsiniz.
+- **Ek Özellikler:** masaüstü kısayollarındaki oku ve yönetici izni isteyen oyunlardaki UAC kalkanını kaldırın. Her seçenek geri alınabilir.
+- **Koyu ve açık tema**, Türkçe ve İngilizce arayüz.
+- **Otomatik güncelleme:** IconFix yeni sürümleri kendisi bulur ve tek tıkla kurar. Ayarlarınız ve simgeleriniz korunur.
+
+### İndirme
+
+En son sürümü **[Releases sayfasından](https://github.com/sek302/IconFix/releases/latest)** indirin:
+
+| Dosya | Açıklama |
+| --- | --- |
+| `IconFix.Setup.Vx.y.z.exe` | Kurulum dosyası (önerilen) |
+| `IconFix.Setup.Vx.y.z.zip` | Taşınabilir sürüm, klasöre çıkarıp `IconFix.exe` dosyasını çalıştırın |
+
+**Gereksinimler:** Windows 10 veya 11 (64-bit). Ayrıca .NET kurmanız gerekmez.
+
+> Uygulama yeni olduğu için Windows SmartScreen ilk açılışta uyarı gösterebilir. Devam etmek için **Ek bilgi → Yine de çalıştır**'a tıklayın.
+
+### Nasıl kullanılır
+
+1. IconFix'i açın. Yüklü oyunlarınız otomatik listelenir.
+2. Bir oyuna tıklayın, uygun simgeler gösterilir.
+3. Bir simge seçin ya da kendi resminizi yükleyin ve **Seçili İkonu Uygula**'ya basın.
+4. Masaüstü kısayolu yeni simgeyle oluşturulur veya güncellenir.
+
+İlk simge aramasında uygulama ücretsiz bir API anahtarı ister ve bunu birkaç adımda nasıl alacağınızı gösterir.
+
+### Geri bildirim
+
+Bir hata mı buldunuz ya da bir fikriniz mi var? Uygulamadaki **Geri Bildirim** formunu kullanın veya bir [issue](https://github.com/sek302/IconFix/issues) açın.
+
+---
+
+## English
+
 Launchers like Steam and Epic Games create `.url` desktop shortcuts that Windows struggles to scale, leaving your icons blurry or mismatched.
 
 IconFix converts them into real `.lnk` Windows shortcuts, lets you pick crisp, high-resolution icons, and turns your own images into `.ico` files, while your games still launch through their original clients.
 
-<p align="center">
-  <img src="docs/screenshots/main.png" alt="IconFix main screen" width="860" />
-</p>
-
-## Features
+### Features
 
 - **Sharp desktop icons:** replaces blurry `.url` shortcuts with real `.lnk` shortcuts and multi-size icons (256, 64, 48, 32, 16 px).
 - **Icon search:** pick from many high-resolution icons for each game with a single click.
@@ -34,13 +86,7 @@ IconFix converts them into real `.lnk` Windows shortcuts, lets you pick crisp, h
 - **Dark and light theme**, English and Turkish interface.
 - **Automatic updates:** IconFix finds new versions and installs them in one click. Your settings and icons are kept.
 
-<p align="center">
-  <img src="docs/screenshots/extras.png" alt="Extra Features" width="420" />
-  &nbsp;
-  <img src="docs/screenshots/settings.png" alt="Settings" width="420" />
-</p>
-
-## Download
+### Download
 
 Get the latest version from the **[Releases page](https://github.com/sek302/IconFix/releases/latest)**:
 
@@ -53,7 +99,7 @@ Get the latest version from the **[Releases page](https://github.com/sek302/Icon
 
 > Windows SmartScreen may show a warning the first time because the app is new and not yet widely known. Click **More info → Run anyway** to continue.
 
-## How to use
+### How to use
 
 1. Open IconFix. Your installed games are listed automatically.
 2. Click a game to see the available icons.
@@ -62,7 +108,7 @@ Get the latest version from the **[Releases page](https://github.com/sek302/Icon
 
 The first time you search for icons, the app asks for a free API key and shows you how to get it in a few steps.
 
-## Feedback
+### Feedback
 
 Found a bug or have an idea? Use the **Feedback** form inside the app, or open an [issue](https://github.com/sek302/IconFix/issues).
 
@@ -70,6 +116,6 @@ Found a bug or have an idea? Use the **Feedback** form inside the app, or open a
 
 <div align="center">
 
-Developed by **Selami Emir KAYMAKCI**
+Geliştiren / Developed by **Selami Emir KAYMAKCI**
 
 </div>
