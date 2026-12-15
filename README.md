@@ -1,3 +1,3 @@
 # IconFix
-Platforms such as Steam and Epic Games usually add game shortcuts to your desktop as internet shortcuts (.url). These don't behave like real Windows shortcuts. As the number of games grows, Windows can't scale their icons properly, so they look blurry or show up in different sizes.
-IconFix turns these into real Windows shortcuts (.lnk) and lets you pick a sharp, high-resolution icon for every game, just the way you like it. Your games still launch through their own launcher.
+Launchers like Steam and Epic Games create .url desktop shortcuts that Windows struggles to scale, leaving your icons blurry or mismatched.
+IconFix converts them into real .lnk Windows shortcuts, lets you pick crisp, high-res icons, and automatically turns your own PNG, JPEG, WebP, or AVIF images into .ico files—all while still launching games through their original clients.
