@@ -17,6 +17,16 @@
 
 [Türkçe](#türkçe) · [English](#english)
 
+<br />
+
+<img src="docs/screenshots/main.png" alt="IconFix" width="860" />
+
+<br /><br />
+
+<img src="docs/screenshots/extras.png" alt="Ek Özellikler / Extra Features" width="425" />
+&nbsp;
+<img src="docs/screenshots/settings.png" alt="Ayarlar / Settings" width="425" />
+
 </div>
 
 ---
