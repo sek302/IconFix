@@ -15,6 +15,8 @@
 ![WPF](https://img.shields.io/badge/UI-WPF-5c2d91)
 ![AI assisted](https://img.shields.io/badge/AI--assisted-Claude-d97757)
 
+**[🌐 Web sitesi / Website](https://sek302.github.io/IconFix/)**
+
 [Türkçe](#türkçe) · [English](#english)
 
 <br />
@@ -85,7 +87,11 @@ En son sürümü **[Releases sayfasından](https://github.com/sek302/IconFix/rel
 
 ### Gizlilik
 
-Hesap gerekmez. Ayarların ve yüklediğin simgeler yalnızca bilgisayarında (`%APPDATA%\SteamIconManager`) saklanır. Uygulama internete sadece simge araması, oyun adlarını bulma ve güncelleme kontrolü için bağlanır. Geri bildirim yalnızca sen gönderdiğinde iletilir.
+Hesap, reklam ya da kişisel veri toplama yok. Ayarların ve yüklediğin simgeler yalnızca bilgisayarında (`%APPDATA%\SteamIconManager`) saklanır. Uygulama internete simge araması, oyun adlarını bulma ve güncelleme kontrolü için bağlanır.
+
+Uygulamayı geliştirebilmek için 1.5.0 sürümünden itibaren anonim kullanım istatistikleri ve hata raporları gönderilir. Bunlar rastgele bir kimlikle gider; adın, dosyaların, oyun klasörlerin, IP adresin ve konumun gönderilmez. İstediğin zaman **Ayarlar > Anonim kullanım istatistiklerini gönder** seçeneğiyle kapatabilirsin. Geri bildirim yalnızca sen gönderdiğinde iletilir.
+
+Ayrıntılar için [Gizlilik Politikası](https://sek302.github.io/IconFix/privacy.html).
 
 ### Geri bildirim
 
@@ -151,7 +157,11 @@ To search for icons on the web, the app asks for a free API key and shows you ho
 
 ### Privacy
 
-No account needed. Your settings and uploaded icons stay on your computer (`%APPDATA%\SteamIconManager`). The app only goes online for icon search, looking up game names and checking for updates. Feedback is sent only when you send it.
+No account, no ads and no personal data collection. Your settings and uploaded icons stay on your computer (`%APPDATA%\SteamIconManager`). The app goes online for icon search, looking up game names and checking for updates.
+
+To help improve the app, version 1.5.0 and later send anonymous usage statistics and error reports. They are sent with a random ID; your name, files, game folders, IP address and location are never sent. You can turn this off at any time under **Settings > Send anonymous usage statistics**. Feedback is sent only when you send it.
+
+See the [Privacy Policy](https://sek302.github.io/IconFix/privacy.html) for details.
 
 ### Feedback
 
