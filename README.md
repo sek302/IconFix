@@ -33,41 +33,44 @@
 
 ## Türkçe
 
-Steam ve Epic Games gibi başlatıcılar masaüstüne `.url` kısayolları oluşturur. Windows bu kısayolların simgelerini düzgün ölçekleyemez, bu yüzden simgeler bulanık ya da uyumsuz görünür.
+Oyun simgelerini internette arayıp tek tek düzeltmekten yoruldun mu?
 
-IconFix bu kısayolları gerçek `.lnk` Windows kısayollarına çevirir, net ve yüksek çözünürlüklü simgeler seçmenizi sağlar ve kendi resimlerinizi `.ico` dosyasına dönüştürür. Oyunlarınız yine kendi başlatıcıları üzerinden açılır.
+IconFix, masaüstündeki oyun kısayollarının küçük, bulanık ya da boş görünen simgelerini düzeltir. Oyunlarını otomatik bulur, her oyun için yüksek kaliteli simgeler sunar ve seçtiğin simgeyi tek tıkla uygular. Oyunların yine kendi başlatıcısı üzerinden açılır.
 
 ### Özellikler
 
-- **Net masaüstü simgeleri:** bulanık `.url` kısayollarını gerçek `.lnk` kısayollarıyla ve çok boyutlu simgelerle (256, 64, 48, 32, 16 px) değiştirir.
-- **Simge arama:** her oyun için çok sayıda yüksek çözünürlüklü simge arasından tek tıkla seçim yapın.
-- **Kendi resimleriniz:** PNG, JPEG, WebP veya AVIF dosyalarınızı kullanın, IconFix bunları sizin için `.ico` dosyasına çevirir.
-- **Birçok platform:** Steam, Epic Games, GOG, Ubisoft Connect, Amazon Games, EA app ve Rockstar Games. Oyunlar otomatik bulunur, başka bir oyun klasörünü de ekleyebilirsiniz.
-- **Ek Özellikler:** masaüstü kısayollarındaki oku ve yönetici izni isteyen oyunlardaki UAC kalkanını kaldırın. Her seçenek geri alınabilir.
+- **Oyunlarını otomatik bulur:** Steam, Epic Games, GOG, Ubisoft Connect, EA app, Battle.net, Amazon Games ve Rockstar Games. Başlatıcısı olmayan oyunlar da masaüstü ve Başlat menüsü kısayollarından, sürücü taramasından ve eklediğin klasörlerden bulunur. Listede olmayan bir oyunu `.exe` dosyasını seçerek kendin ekleyebilirsin.
+- **Hazır simgeler:** her oyun için IconFix Arşivi'nden ve internetten yüksek kaliteli simgeler gelir. Arşivdeki simgeler hiçbir ayar gerektirmez.
+- **Kendi görsellerin:** PNG, JPEG, WebP, AVIF ve diğer biçimlerdeki resimlerini kullan, IconFix bunları senin için simgeye çevirir. Yüklediğin simgeler saklanır, sonra tekrar kullanabilirsin.
+- **Net kısayollar:** kısayollar gerçek Windows `.lnk` kısayolu olarak oluşturulur, simgeler 256, 64, 48, 32 ve 16 px boyutlarını içerir. Her boyutta keskin görünür.
+- **Simge stili:** simgelere yuvarlak köşe, çerçeve ve gölge ekle. Ayarı değiştirdiğinde mevcut simgeler de güncellenir.
+- **Kısayol oku ve UAC kalkanı:** masaüstü kısayollarındaki oku ve yönetici izni isteyen oyunlardaki kalkan işaretini kaldır. Her seçenek geri alınabilir.
+- **Kısayol klasörü:** kısayolların masaüstünde mi yoksa seçtiğin bir klasörde mi oluşturulacağına sen karar verirsin.
+- **Oyun listesini düzenle:** oyunların adını değiştir, istemediklerini listeden gizle, oyun klasörünü tek tıkla aç, listeyi ada göre sırala.
 - **Koyu ve açık tema**, Türkçe ve İngilizce arayüz.
-- **Otomatik güncelleme:** IconFix yeni sürümleri kendisi bulur ve tek tıkla kurar. Ayarlarınız ve simgeleriniz korunur.
+- **Otomatik güncelleme:** IconFix yeni sürümleri kendisi bulur ve tek tıkla kurar. Ayarların ve simgelerin korunur.
 
 ### İndirme
 
-En son sürümü **[Releases sayfasından](https://github.com/sek302/IconFix/releases/latest)** indirin:
+En son sürümü **[Releases sayfasından](https://github.com/sek302/IconFix/releases/latest)** indir:
 
 | Dosya | Açıklama |
 | --- | --- |
 | `IconFix.Setup.Vx.y.z.exe` | Kurulum dosyası (önerilen) |
-| `IconFix.Setup.Vx.y.z.zip` | Taşınabilir sürüm, klasöre çıkarıp `IconFix.exe` dosyasını çalıştırın |
+| `IconFix.Setup.Vx.y.z.zip` | Taşınabilir sürüm, klasöre çıkarıp `IconFix.exe` dosyasını çalıştır |
 
-**Gereksinimler:** Windows 10 veya 11 (64-bit). Ayrıca .NET kurmanız gerekmez.
+**Gereksinimler:** Windows 10 veya 11 (64-bit). Ayrıca .NET kurman gerekmez.
 
-> Uygulama yeni olduğu için Windows SmartScreen ilk açılışta uyarı gösterebilir. Devam etmek için **Ek bilgi → Yine de çalıştır**'a tıklayın.
+> Uygulama yeni olduğu için Windows SmartScreen ilk açılışta uyarı gösterebilir. Devam etmek için **Ek bilgi → Yine de çalıştır**'a tıkla.
 
 ### Nasıl kullanılır
 
-1. IconFix'i açın. Yüklü oyunlarınız otomatik listelenir.
-2. Bir oyuna tıklayın, uygun simgeler gösterilir.
-3. Bir simge seçin ya da kendi resminizi yükleyin ve **Seçili İkonu Uygula**'ya basın.
-4. Masaüstü kısayolu yeni simgeyle oluşturulur veya güncellenir.
+1. IconFix'i aç. Oyunların otomatik olarak listelenir.
+2. Bir oyuna tıkla, uygun simgeler gösterilir.
+3. Bir simge seç ya da kendi görselini yükle ve **Seçili İkonu Uygula**'ya bas.
+4. Kısayol yeni simgeyle oluşturulur veya güncellenir.
 
-İlk simge aramasında uygulama ücretsiz bir API anahtarı ister ve bunu birkaç adımda nasıl alacağınızı gösterir.
+İnternetten simge aramak için uygulama ücretsiz bir API anahtarı ister ve nasıl alacağını birkaç adımda gösterir. IconFix Arşivi ve kendi görsellerin için anahtar gerekmez.
 
 ### Teknik detaylar
 
@@ -82,27 +85,34 @@ En son sürümü **[Releases sayfasından](https://github.com/sek302/IconFix/rel
 
 ### Gizlilik
 
-Hesap gerekmez. Ayarlarınız ve yüklediğiniz simgeler yalnızca bilgisayarınızda (`%APPDATA%\SteamIconManager`) saklanır. Uygulama internete sadece simge araması, oyun adlarını bulma ve güncelleme kontrolü için bağlanır. Geri bildirim yalnızca siz gönderdiğinizde iletilir.
+Hesap gerekmez. Ayarların ve yüklediğin simgeler yalnızca bilgisayarında (`%APPDATA%\SteamIconManager`) saklanır. Uygulama internete sadece simge araması, oyun adlarını bulma ve güncelleme kontrolü için bağlanır. Geri bildirim yalnızca sen gönderdiğinde iletilir.
 
 ### Geri bildirim
 
-Bir hata mı buldunuz ya da bir fikriniz mi var? Uygulamadaki **Geri Bildirim** formunu kullanın veya bir [issue](https://github.com/sek302/IconFix/issues) açın.
+Bir hata mı buldun ya da bir fikrin mi var? Uygulamadaki **Geri Bildirim** formunu kullan veya bir [issue](https://github.com/sek302/IconFix/issues) aç.
+
+### Destek ol
+
+IconFix ücretsizdir ve tüm özellikleri herkese açıktır. Geliştirmeye destek olmak istersen [Patreon](https://www.patreon.com/cw/sek302) üzerinden katkıda bulunabilirsin.
 
 ---
 
 ## English
 
-Launchers like Steam and Epic Games create `.url` desktop shortcuts that Windows struggles to scale, leaving your icons blurry or mismatched.
+Tired of searching the web for game icons and fixing them one by one?
 
-IconFix converts them into real `.lnk` Windows shortcuts, lets you pick crisp, high-resolution icons, and turns your own images into `.ico` files, while your games still launch through their original clients.
+IconFix fixes game shortcut icons that look small, blurry or blank on your desktop. It finds your games automatically, offers high-quality icons for each one, and applies the icon you choose in a single click. Your games still launch through their own launcher.
 
 ### Features
 
-- **Sharp desktop icons:** replaces blurry `.url` shortcuts with real `.lnk` shortcuts and multi-size icons (256, 64, 48, 32, 16 px).
-- **Icon search:** pick from many high-resolution icons for each game with a single click.
-- **Your own images:** use PNG, JPEG, WebP or AVIF files; IconFix converts them to `.ico` for you.
-- **Many platforms:** Steam, Epic Games, GOG, Ubisoft Connect, Amazon Games, EA app and Rockstar Games. Games are found automatically, and you can add any other game folder.
-- **Extra Features:** remove the arrow from desktop shortcuts and the UAC shield from games that need administrator rights. Every option can be undone.
+- **Finds your games automatically:** Steam, Epic Games, GOG, Ubisoft Connect, EA app, Battle.net, Amazon Games and Rockstar Games. Games without a launcher are found too, through desktop and Start menu shortcuts, a drive scan and folders you add. You can also add any missing game yourself by picking its `.exe` file.
+- **Ready-made icons:** every game gets high-quality icons from the IconFix Archive and the web. Archive icons work without any setup.
+- **Your own images:** use PNG, JPEG, WebP, AVIF and other image files; IconFix turns them into icons for you. Uploaded icons are kept so you can reuse them later.
+- **Sharp shortcuts:** shortcuts are created as real Windows `.lnk` shortcuts, with icons that include 256, 64, 48, 32 and 16 px sizes, so they look crisp at every size.
+- **Icon style:** add rounded corners, a border and a shadow to your icons. Existing icons are updated when you change the style.
+- **Shortcut arrow and UAC shield:** remove the arrow from desktop shortcuts and the shield badge from games that need administrator rights. Every option can be undone.
+- **Shortcut folder:** choose whether shortcuts are created on the desktop or in a folder of your choice.
+- **Organize your list:** rename games, hide the ones you don't want, open a game's folder in one click, and sort the list by name.
 - **Dark and light theme**, English and Turkish interface.
 - **Automatic updates:** IconFix finds new versions and installs them in one click. Your settings and icons are kept.
 
@@ -121,12 +131,12 @@ Get the latest version from the **[Releases page](https://github.com/sek302/Icon
 
 ### How to use
 
-1. Open IconFix. Your installed games are listed automatically.
+1. Open IconFix. Your games are listed automatically.
 2. Click a game to see the available icons.
 3. Pick an icon, or upload your own image, and click **Apply Selected Icon**.
-4. The desktop shortcut is created or updated with the new icon.
+4. The shortcut is created or updated with the new icon.
 
-The first time you search for icons, the app asks for a free API key and shows you how to get it in a few steps.
+To search for icons on the web, the app asks for a free API key and shows you how to get it in a few steps. The IconFix Archive and your own images need no key.
 
 ### Technical details
 
@@ -146,6 +156,10 @@ No account needed. Your settings and uploaded icons stay on your computer (`%APP
 ### Feedback
 
 Found a bug or have an idea? Use the **Feedback** form inside the app, or open an [issue](https://github.com/sek302/IconFix/issues).
+
+### Support
+
+IconFix is free and every feature is available to everyone. If you'd like to support development, you can do so on [Patreon](https://www.patreon.com/cw/sek302).
 
 ---
 
