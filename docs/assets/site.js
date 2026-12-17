@@ -11,6 +11,9 @@
   }
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
+  // A ?lang=tr|en query (used by language-specific share links) overrides the saved choice.
+  var q = /[?&]lang=(tr|en)\b/.exec(location.search);
+  if (q) saved = q[1];
   var nav = (navigator.language || 'en').toLowerCase();
   setLang(saved || (nav.indexOf('tr') === 0 ? 'tr' : 'en'));
   document.querySelectorAll('.lang button').forEach(function (b) {
