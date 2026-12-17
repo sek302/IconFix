@@ -1,0 +1,4985 @@
+{
+  "icons": [
+    {
+      "file": "007-first-light.png",
+      "name": "007 First Light",
+      "aliases": [],
+      "steamAppId": "3768760"
+    },
+    {
+      "file": "twelve-minutes.png",
+      "name": "Twelve Minutes",
+      "aliases": [
+        "12 Minutes"
+      ],
+      "steamAppId": "1097200"
+    },
+    {
+      "file": "9-kings.png",
+      "name": "9 Kings",
+      "aliases": [],
+      "steamAppId": "2784470"
+    },
+    {
+      "file": "a-plague-tale-innocence.png",
+      "name": "A Plague Tale: Innocence",
+      "aliases": [],
+      "steamAppId": "752590"
+    },
+    {
+      "file": "a-plague-tale-requiem.png",
+      "name": "A Plague Tale: Requiem",
+      "aliases": [],
+      "steamAppId": "1182900"
+    },
+    {
+      "file": "assassin-s-creed-shadows.png",
+      "name": "Assassin's Creed Shadows",
+      "aliases": [
+        "AC Shadows",
+        "AC Shadows Gold"
+      ],
+      "steamAppId": "3159330"
+    },
+    {
+      "file": "assassin-s-creed-shadows-2.png",
+      "name": "Assassin's Creed Shadows",
+      "aliases": [
+        "AC Shadows",
+        "AC Shadows Gold"
+      ],
+      "steamAppId": "3159330"
+    },
+    {
+      "file": "ai-limit.png",
+      "name": "AI LIMIT",
+      "aliases": [
+        "AI Limit Deluxe",
+        "AI Limit Deluxe Edition"
+      ],
+      "steamAppId": "2407270"
+    },
+    {
+      "file": "abzu.png",
+      "name": "ABZÛ",
+      "aliases": [],
+      "steamAppId": "384190"
+    },
+    {
+      "file": "adios.png",
+      "name": "Adios",
+      "aliases": [],
+      "steamAppId": "1271400"
+    },
+    {
+      "file": "afterimage.png",
+      "name": "Afterimage",
+      "aliases": [],
+      "steamAppId": "1701520"
+    },
+    {
+      "file": "age-of-darkness-final-stand.png",
+      "name": "Age of Darkness: Final Stand",
+      "aliases": [],
+      "steamAppId": "1426450"
+    },
+    {
+      "file": "age-of-empires-iv.png",
+      "name": "Age of Empires IV",
+      "aliases": [
+        "Age of Empires 4",
+        "Age of Empires 4: Anniversary Edition",
+        "Age of Empires IV: Anniversary Edition",
+        "AoE 4",
+        "AoE IV"
+      ],
+      "steamAppId": "1466860"
+    },
+    {
+      "file": "age-of-mythology-retold.png",
+      "name": "Age of Mythology: Retold",
+      "aliases": [
+        "age of mythology retold premium",
+        "Age of Mythology Retold Premium Edition",
+        "AoM Retold"
+      ],
+      "steamAppId": "1934680"
+    },
+    {
+      "file": "age-of-mythology-retold-2.png",
+      "name": "Age of Mythology: Retold",
+      "aliases": [
+        "age of mythology retold premium",
+        "Age of Mythology Retold Premium Edition",
+        "AoM Retold"
+      ],
+      "steamAppId": "1934680"
+    },
+    {
+      "file": "age-of-mythology.png",
+      "name": "Age of Mythology",
+      "aliases": [
+        "Age of Mythology: Extended Edition"
+      ],
+      "steamAppId": "266840"
+    },
+    {
+      "file": "agent-64-spies-never-die.png",
+      "name": "Agent 64: Spies Never Die",
+      "aliases": [],
+      "steamAppId": "1574480"
+    },
+    {
+      "file": "agony.png",
+      "name": "Agony",
+      "aliases": [
+        "Agony Unrated"
+      ],
+      "steamAppId": "879420"
+    },
+    {
+      "file": "alan-wake-2.png",
+      "name": "Alan Wake 2",
+      "aliases": [
+        "Alan Wake II"
+      ]
+    },
+    {
+      "file": "alan-wake-remastered.png",
+      "name": "Alan Wake Remastered",
+      "aliases": [
+        "Alan Wake"
+      ],
+      "steamAppId": "108710"
+    },
+    {
+      "file": "alice-madness-returns.png",
+      "name": "Alice: Madness Returns",
+      "aliases": [],
+      "steamAppId": "19680"
+    },
+    {
+      "file": "alien-isolation.png",
+      "name": "Alien: Isolation",
+      "aliases": [],
+      "steamAppId": "214490"
+    },
+    {
+      "file": "aliens-vs-predator.png",
+      "name": "Aliens vs. Predator",
+      "aliases": [],
+      "steamAppId": "10680"
+    },
+    {
+      "file": "alpha-protocol.png",
+      "name": "Alpha Protocol",
+      "aliases": [],
+      "steamAppId": "34010"
+    },
+    {
+      "file": "american-fugitive.png",
+      "name": "American Fugitive",
+      "aliases": [],
+      "steamAppId": "934780"
+    },
+    {
+      "file": "amok-runner.png",
+      "name": "Amok Runner",
+      "aliases": [],
+      "steamAppId": "2077650"
+    },
+    {
+      "file": "among-the-sleep.png",
+      "name": "Among the Sleep",
+      "aliases": [
+        "Among the Sleep - Enhanced Edition"
+      ],
+      "steamAppId": "250620"
+    },
+    {
+      "file": "anomaly-agent.png",
+      "name": "Anomaly Agent",
+      "aliases": [],
+      "steamAppId": "2378620"
+    },
+    {
+      "file": "anomalith.png",
+      "name": "Anomalith",
+      "aliases": [],
+      "steamAppId": "4017880"
+    },
+    {
+      "file": "apex-point.png",
+      "name": "Apex Point",
+      "aliases": [
+        "Apex Point B"
+      ],
+      "steamAppId": "2102520"
+    },
+    {
+      "file": "apex-point-2.png",
+      "name": "Apex Point",
+      "aliases": [
+        "Apex Point B"
+      ],
+      "steamAppId": "2102520"
+    },
+    {
+      "file": "apsulov-end-of-gods.png",
+      "name": "Apsulov: End of Gods",
+      "aliases": [],
+      "steamAppId": "960980"
+    },
+    {
+      "file": "aquatico.png",
+      "name": "Aquatico",
+      "aliases": [],
+      "steamAppId": "1812300"
+    },
+    {
+      "file": "aragami.png",
+      "name": "Aragami",
+      "aliases": [
+        "Aragami 1",
+        "Aragami I"
+      ],
+      "steamAppId": "280160"
+    },
+    {
+      "file": "aragami-2.png",
+      "name": "Aragami 2",
+      "aliases": [
+        "Aragami II"
+      ],
+      "steamAppId": "1158370"
+    },
+    {
+      "file": "ashen-knights-one-passage.png",
+      "name": "Ashen Knights: One Passage",
+      "aliases": [],
+      "steamAppId": "2021230"
+    },
+    {
+      "file": "assassin-s-creed-black-flag-resynced.png",
+      "name": "Assassin's Creed Black Flag Resynced",
+      "aliases": [
+        "Assassin Creed Black Flag Resynced",
+        "assassin creed black flag resynced deluxe edition"
+      ],
+      "steamAppId": "3751950"
+    },
+    {
+      "file": "assassin-s-creed-black-flag-resynced-2.png",
+      "name": "Assassin's Creed Black Flag Resynced",
+      "aliases": [
+        "Assassin Creed Black Flag Resynced",
+        "assassin creed black flag resynced deluxe edition"
+      ],
+      "steamAppId": "3751950"
+    },
+    {
+      "file": "assassin-s-creed.png",
+      "name": "Assassin's Creed",
+      "aliases": [
+        "Assassin's Creed Director's Cut Edition"
+      ],
+      "steamAppId": "15100"
+    },
+    {
+      "file": "assassin-s-creed-ii.png",
+      "name": "Assassin's Creed II",
+      "aliases": [
+        "Assassin's Creed 2"
+      ],
+      "steamAppId": "33230"
+    },
+    {
+      "file": "atomic-heart.png",
+      "name": "Atomic Heart",
+      "aliases": [],
+      "steamAppId": "668580"
+    },
+    {
+      "file": "battlefield-2042.png",
+      "name": "Battlefield 2042",
+      "aliases": [
+        "BF 2042"
+      ],
+      "steamAppId": "1517290"
+    },
+    {
+      "file": "battlefield-6.png",
+      "name": "Battlefield 6",
+      "aliases": [
+        "Battlefield VI",
+        "BF 6",
+        "BF VI"
+      ],
+      "steamAppId": "2807960"
+    },
+    {
+      "file": "bmw-m3-challenge.png",
+      "name": "BMW M3 Challenge",
+      "aliases": []
+    },
+    {
+      "file": "balatro.png",
+      "name": "Balatro",
+      "aliases": [],
+      "steamAppId": "2379780"
+    },
+    {
+      "file": "baldur-s-gate-3.png",
+      "name": "Baldur's Gate 3",
+      "aliases": [
+        "Baldur's Gate III",
+        "BG3"
+      ],
+      "steamAppId": "1086940"
+    },
+    {
+      "file": "batman-arkham-asylum.png",
+      "name": "Batman: Arkham Asylum",
+      "aliases": [
+        "Batman Arkham Asylum Game of the Year Edition"
+      ],
+      "steamAppId": "35140"
+    },
+    {
+      "file": "batman-arkham-city.png",
+      "name": "Batman: Arkham City",
+      "aliases": [
+        "Batman Arkham City - Game of the Year Edition"
+      ],
+      "steamAppId": "200260"
+    },
+    {
+      "file": "batman-arkham-knight.png",
+      "name": "Batman: Arkham Knight",
+      "aliases": [],
+      "steamAppId": "208650"
+    },
+    {
+      "file": "batman-vengeance.png",
+      "name": "Batman: Vengeance",
+      "aliases": [
+        "Batman Vengance"
+      ]
+    },
+    {
+      "file": "bayonetta.png",
+      "name": "Bayonetta",
+      "aliases": [],
+      "steamAppId": "460790"
+    },
+    {
+      "file": "beast-of-reincarnation.png",
+      "name": "Beast of Reincarnation",
+      "aliases": [
+        "Beast of Reincarnation Deluxe"
+      ],
+      "steamAppId": "2001760"
+    },
+    {
+      "file": "beat-cop.png",
+      "name": "Beat Cop",
+      "aliases": [
+        "Beat The Cop"
+      ],
+      "steamAppId": "461950"
+    },
+    {
+      "file": "beholder.png",
+      "name": "Beholder",
+      "aliases": [],
+      "steamAppId": "475550"
+    },
+    {
+      "file": "beholder-2.png",
+      "name": "Beholder 2",
+      "aliases": [
+        "Beholder II"
+      ],
+      "steamAppId": "761620"
+    },
+    {
+      "file": "beyond-blue.png",
+      "name": "Beyond Blue",
+      "aliases": [],
+      "steamAppId": "883360"
+    },
+    {
+      "file": "humankind.png",
+      "name": "HUMANKIND",
+      "aliases": [
+        "Beyond Human",
+        "Humankind Definitive Edition"
+      ],
+      "steamAppId": "1124300"
+    },
+    {
+      "file": "beyond-two-souls.png",
+      "name": "Beyond: Two Souls",
+      "aliases": [],
+      "steamAppId": "960990"
+    },
+    {
+      "file": "binary-domain.png",
+      "name": "Binary Domain",
+      "aliases": [],
+      "steamAppId": "203750"
+    },
+    {
+      "file": "bioshock-2.png",
+      "name": "BioShock 2",
+      "aliases": [
+        "BioShock II",
+        "Bishock 2",
+        "Bishock II"
+      ],
+      "steamAppId": "8850"
+    },
+    {
+      "file": "bioshock-2-2.png",
+      "name": "BioShock 2",
+      "aliases": [
+        "BioShock II",
+        "Bishock 2",
+        "Bishock II"
+      ],
+      "steamAppId": "8850"
+    },
+    {
+      "file": "bioshock-2-remastered.png",
+      "name": "BioShock 2 Remastered",
+      "aliases": [
+        "BioShock II Remastered"
+      ],
+      "steamAppId": "409720"
+    },
+    {
+      "file": "bioshock-remastered.png",
+      "name": "BioShock Remastered",
+      "aliases": [],
+      "steamAppId": "409710"
+    },
+    {
+      "file": "bioshock.png",
+      "name": "BioShock",
+      "aliases": [],
+      "steamAppId": "4029400"
+    },
+    {
+      "file": "bionic-commando.png",
+      "name": "Bionic Commando",
+      "aliases": [],
+      "steamAppId": "21670"
+    },
+    {
+      "file": "black-mesa.png",
+      "name": "Black Mesa",
+      "aliases": [
+        "Black Mesa - 2",
+        "Black Mesa - II",
+        "Black Mesa Definitive Edition"
+      ],
+      "steamAppId": "362890"
+    },
+    {
+      "file": "black-mesa-2.png",
+      "name": "Black Mesa",
+      "aliases": [
+        "Black Mesa - 2",
+        "Black Mesa - II",
+        "Black Mesa Definitive Edition"
+      ],
+      "steamAppId": "362890"
+    },
+    {
+      "file": "black-myth-wukong.png",
+      "name": "Black Myth: Wukong",
+      "aliases": [
+        "Black Myth Wukong A"
+      ],
+      "steamAppId": "2358720"
+    },
+    {
+      "file": "black-myth-wukong-2.png",
+      "name": "Black Myth: Wukong",
+      "aliases": [
+        "Black Myth Wukong A"
+      ],
+      "steamAppId": "2358720"
+    },
+    {
+      "file": "black-and-white-2.png",
+      "name": "Black & White 2",
+      "aliases": [
+        "Black & White II",
+        "Black and White 2",
+        "Black and White II"
+      ]
+    },
+    {
+      "file": "black-and-white-2-battle-of-the-gods.png",
+      "name": "Black & White 2: Battle of the Gods",
+      "aliases": [
+        "Black & White II: Battle of the Gods",
+        "Black and White 2 Battle of the Gods",
+        "Black and White II Battle of the Gods"
+      ]
+    },
+    {
+      "file": "blacksite-area-51.png",
+      "name": "BlackSite: Area 51",
+      "aliases": []
+    },
+    {
+      "file": "blacksite-area-51-2.png",
+      "name": "BlackSite: Area 51",
+      "aliases": []
+    },
+    {
+      "file": "blades-of-time.png",
+      "name": "Blades of Time",
+      "aliases": [],
+      "steamAppId": "208670"
+    },
+    {
+      "file": "blasphemous.png",
+      "name": "Blasphemous",
+      "aliases": [],
+      "steamAppId": "774361"
+    },
+    {
+      "file": "blasphemous-2.png",
+      "name": "Blasphemous 2",
+      "aliases": [
+        "Blasphemous II"
+      ],
+      "steamAppId": "2114740"
+    },
+    {
+      "file": "blood-of-rome.png",
+      "name": "Blood of Rome",
+      "aliases": [],
+      "steamAppId": "2659460"
+    },
+    {
+      "file": "blur.png",
+      "name": "Blur",
+      "aliases": []
+    },
+    {
+      "file": "borderlands-2.png",
+      "name": "Borderlands 2",
+      "aliases": [
+        "Borderlands II"
+      ],
+      "steamAppId": "49520"
+    },
+    {
+      "file": "bright-memory.png",
+      "name": "Bright Memory",
+      "aliases": [],
+      "steamAppId": "955050"
+    },
+    {
+      "file": "bright-memory-infinite.png",
+      "name": "Bright Memory: Infinite",
+      "aliases": [],
+      "steamAppId": "1178830"
+    },
+    {
+      "file": "buckshot-roulette.png",
+      "name": "Buckshot Roulette",
+      "aliases": [
+        "Buckshot",
+        "the buckshot roulette"
+      ],
+      "steamAppId": "2835570"
+    },
+    {
+      "file": "buckshot-roulette-2.png",
+      "name": "Buckshot Roulette",
+      "aliases": [
+        "Buckshot",
+        "the buckshot roulette"
+      ],
+      "steamAppId": "2835570"
+    },
+    {
+      "file": "bulletstorm-full-clip-edition.png",
+      "name": "Bulletstorm: Full Clip Edition",
+      "aliases": [
+        "Bulletstorm",
+        "Bulletstorm Lite"
+      ],
+      "steamAppId": "501590"
+    },
+    {
+      "file": "bully-scholarship-edition.png",
+      "name": "Bully: Scholarship Edition",
+      "aliases": [
+        "Bully"
+      ],
+      "steamAppId": "12200"
+    },
+    {
+      "file": "burnout-paradise-remastered.png",
+      "name": "Burnout Paradise Remastered",
+      "aliases": [],
+      "steamAppId": "1238080"
+    },
+    {
+      "file": "command-and-conquer-generals-zero-hour.png",
+      "name": "Command & Conquer: Generals - Zero Hour",
+      "aliases": [
+        "C&C Generals Zero Hour",
+        "CC Generals Zero",
+        "Generals Zero Hour"
+      ]
+    },
+    {
+      "file": "call-of-duty.png",
+      "name": "Call of Duty",
+      "aliases": [
+        "COD"
+      ],
+      "steamAppId": "1938090"
+    },
+    {
+      "file": "call-of-duty-black-ops-6.png",
+      "name": "Call of Duty: Black Ops 6",
+      "aliases": [
+        "Black Ops 6",
+        "Black Ops VI",
+        "Call of Duty: Black Ops VI",
+        "COD BO6"
+      ],
+      "steamAppId": "4384550"
+    },
+    {
+      "file": "counter-strike.png",
+      "name": "Counter-Strike",
+      "aliases": [
+        "Counter-Strike 1.6",
+        "CS 1.6"
+      ],
+      "steamAppId": "10"
+    },
+    {
+      "file": "counter-strike-2.png",
+      "name": "Counter-Strike 2",
+      "aliases": [
+        "Counter-Strike II",
+        "Counter-Strike: Global Offensive",
+        "CS 2",
+        "CS 2 GO",
+        "CS II",
+        "CS II GO",
+        "CS:GO"
+      ],
+      "steamAppId": "730"
+    },
+    {
+      "file": "counter-strike-2-2.png",
+      "name": "Counter-Strike 2",
+      "aliases": [
+        "Counter-Strike II",
+        "Counter-Strike: Global Offensive",
+        "CS 2",
+        "CS 2 GO",
+        "CS II",
+        "CS II GO",
+        "CS:GO"
+      ],
+      "steamAppId": "730"
+    },
+    {
+      "file": "call-of-duty-modern-warfare-4.png",
+      "name": "Call of Duty: Modern Warfare 4",
+      "aliases": [
+        "Call of Duty - Modern Warfare IV",
+        "COD MW4",
+        "Modern Warfare 4",
+        "Modern Warfare IV"
+      ],
+      "steamAppId": "4435490"
+    },
+    {
+      "file": "carx-drift-racing-online.png",
+      "name": "CarX Drift Racing Online",
+      "aliases": [],
+      "steamAppId": "635260"
+    },
+    {
+      "file": "castlevania-lords-of-shadow-ultimate-edition.png",
+      "name": "Castlevania: Lords of Shadow - Ultimate Edition",
+      "aliases": [
+        "Castlevania: Lords of Shadow"
+      ],
+      "steamAppId": "234080"
+    },
+    {
+      "file": "castlevania-lords-of-shadow-2.png",
+      "name": "Castlevania: Lords of Shadow 2",
+      "aliases": [
+        "Castlevania Lords of Shadow II"
+      ],
+      "steamAppId": "239250"
+    },
+    {
+      "file": "cat-quest.png",
+      "name": "Cat Quest",
+      "aliases": [],
+      "steamAppId": "593280"
+    },
+    {
+      "file": "cat-quest-ii.png",
+      "name": "Cat Quest II",
+      "aliases": [
+        "Cat Quest 2"
+      ],
+      "steamAppId": "914710"
+    },
+    {
+      "file": "cataclismo.png",
+      "name": "Cataclismo",
+      "aliases": [],
+      "steamAppId": "1422440"
+    },
+    {
+      "file": "celeste.png",
+      "name": "Celeste",
+      "aliases": [],
+      "steamAppId": "504230"
+    },
+    {
+      "file": "chained-together.png",
+      "name": "Chained Together",
+      "aliases": [],
+      "steamAppId": "2567870"
+    },
+    {
+      "file": "chernobylite.png",
+      "name": "Chernobylite",
+      "aliases": [
+        "Chernobylite Complete Edition"
+      ],
+      "steamAppId": "1016800"
+    },
+    {
+      "file": "chorus.png",
+      "name": "Chorus",
+      "aliases": [],
+      "steamAppId": "1153640"
+    },
+    {
+      "file": "cities-skylines.png",
+      "name": "Cities: Skylines",
+      "aliases": [],
+      "steamAppId": "255710"
+    },
+    {
+      "file": "cloudpunk.png",
+      "name": "Cloudpunk",
+      "aliases": [],
+      "steamAppId": "746850"
+    },
+    {
+      "file": "code-vein.png",
+      "name": "Code Vein",
+      "aliases": [],
+      "steamAppId": "678960"
+    },
+    {
+      "file": "code-vein-ii.png",
+      "name": "Code Vein II",
+      "aliases": [
+        "Code Vein 2",
+        "code vein 2 ultimate edition",
+        "code vein II ultimate edition"
+      ],
+      "steamAppId": "2362060"
+    },
+    {
+      "file": "command-and-conquer-red-alert-2.png",
+      "name": "Command & Conquer: Red Alert 2",
+      "aliases": [
+        "Command & Conquer: Red Alert II",
+        "Command and Conquer Red Alert 2",
+        "Command and Conquer Red Alert II",
+        "Red Alert 2",
+        "Red Alert II"
+      ],
+      "steamAppId": "2229850"
+    },
+    {
+      "file": "command-and-conquer-red-alert-2-2.png",
+      "name": "Command & Conquer: Red Alert 2",
+      "aliases": [
+        "Command & Conquer: Red Alert II",
+        "Command and Conquer Red Alert 2",
+        "Command and Conquer Red Alert II",
+        "Red Alert 2",
+        "Red Alert II"
+      ],
+      "steamAppId": "2229850"
+    },
+    {
+      "file": "compass-of-destiny-istanbul.png",
+      "name": "Compass of Destiny: Istanbul",
+      "aliases": [
+        "Compass of the Destiny Istanbul"
+      ],
+      "steamAppId": "2302840"
+    },
+    {
+      "file": "conarium.png",
+      "name": "Conarium",
+      "aliases": [],
+      "steamAppId": "313780"
+    },
+    {
+      "file": "control.png",
+      "name": "Control",
+      "aliases": [
+        "Control Ultimate Edition"
+      ],
+      "steamAppId": "870780"
+    },
+    {
+      "file": "control-resonant.png",
+      "name": "Control Resonant",
+      "aliases": [
+        "control resonant digital deluxe edition"
+      ],
+      "steamAppId": "3669870"
+    },
+    {
+      "file": "control-resonant-2.png",
+      "name": "Control Resonant",
+      "aliases": [
+        "control resonant digital deluxe edition"
+      ],
+      "steamAppId": "3669870"
+    },
+    {
+      "file": "coromon.png",
+      "name": "Coromon",
+      "aliases": [],
+      "steamAppId": "1218210"
+    },
+    {
+      "file": "cozy-grove.png",
+      "name": "Cozy Grove",
+      "aliases": [],
+      "steamAppId": "1458100"
+    },
+    {
+      "file": "crashmetal-cyberpunk.png",
+      "name": "CrashMetal - Cyberpunk",
+      "aliases": []
+    },
+    {
+      "file": "crimson-desert.png",
+      "name": "Crimson Desert",
+      "aliases": [
+        "Crimson Desert Enhanced"
+      ],
+      "steamAppId": "3321460"
+    },
+    {
+      "file": "crimson-desert-2.png",
+      "name": "Crimson Desert",
+      "aliases": [
+        "Crimson Desert Enhanced"
+      ],
+      "steamAppId": "3321460"
+    },
+    {
+      "file": "crimson-desert-3.png",
+      "name": "Crimson Desert",
+      "aliases": [
+        "Crimson Desert Enhanced"
+      ],
+      "steamAppId": "3321460"
+    },
+    {
+      "file": "crimson-desert-4.png",
+      "name": "Crimson Desert",
+      "aliases": [
+        "Crimson Desert Enhanced"
+      ],
+      "steamAppId": "3321460"
+    },
+    {
+      "file": "crimson-desert-5.png",
+      "name": "Crimson Desert",
+      "aliases": [
+        "Crimson Desert Enhanced"
+      ],
+      "steamAppId": "3321460"
+    },
+    {
+      "file": "crysis-remastered.png",
+      "name": "Crysis Remastered",
+      "aliases": [],
+      "steamAppId": "1715130"
+    },
+    {
+      "file": "cult-of-the-lamb.png",
+      "name": "Cult of the Lamb",
+      "aliases": [],
+      "steamAppId": "1313140"
+    },
+    {
+      "file": "cyberpunk-2077.png",
+      "name": "Cyberpunk 2077",
+      "aliases": [
+        "Cyberpunk 2077 1",
+        "Cyberpunk 2077 I"
+      ],
+      "steamAppId": "1091500"
+    },
+    {
+      "file": "cyberpunk-2077-2.png",
+      "name": "Cyberpunk 2077",
+      "aliases": [
+        "Cyberpunk 2077 1",
+        "Cyberpunk 2077 I"
+      ],
+      "steamAppId": "1091500"
+    },
+    {
+      "file": "dark-souls-iii.png",
+      "name": "Dark Souls III",
+      "aliases": [
+        "Dark Souls 3"
+      ],
+      "steamAppId": "374320"
+    },
+    {
+      "file": "dark-souls-ii.png",
+      "name": "Dark Souls II",
+      "aliases": [
+        "Dark Souls 2",
+        "Dark Souls 2: Scholar of the First Sin",
+        "Dark Souls II: Scholar of the First Sin"
+      ],
+      "steamAppId": "236430"
+    },
+    {
+      "file": "devil-may-cry-4.png",
+      "name": "Devil May Cry 4",
+      "aliases": [
+        "Devil May Cry 4 Special Edition",
+        "Devil May Cry IV",
+        "Devil May Cry IV Special Edition",
+        "DMC 4",
+        "DMC IV"
+      ],
+      "steamAppId": "329050"
+    },
+    {
+      "file": "dagger-directive.png",
+      "name": "Dagger Directive",
+      "aliases": [],
+      "steamAppId": "2437670"
+    },
+    {
+      "file": "dandy-ace.png",
+      "name": "Dandy Ace",
+      "aliases": [],
+      "steamAppId": "1037130"
+    },
+    {
+      "file": "dante-s-inferno.png",
+      "name": "Dante's Inferno",
+      "aliases": [
+        "Dante"
+      ]
+    },
+    {
+      "file": "dark-void.png",
+      "name": "Dark Void",
+      "aliases": []
+    },
+    {
+      "file": "darksiders.png",
+      "name": "Darksiders",
+      "aliases": [
+        "Darksiders 1",
+        "Darksiders I",
+        "Darksiders Warmastered Edition"
+      ],
+      "steamAppId": "462780"
+    },
+    {
+      "file": "darksiders-2.png",
+      "name": "Darksiders",
+      "aliases": [
+        "Darksiders 1",
+        "Darksiders I",
+        "Darksiders Warmastered Edition"
+      ],
+      "steamAppId": "462780"
+    },
+    {
+      "file": "darksiders-ii.png",
+      "name": "Darksiders II",
+      "aliases": [
+        "Darksiders 2",
+        "Darksiders 2 Deathinitive Edition",
+        "Darksiders II Deathinitive Edition"
+      ],
+      "steamAppId": "388410"
+    },
+    {
+      "file": "darksiders-iii.png",
+      "name": "Darksiders III",
+      "aliases": [
+        "Darksider 3",
+        "Darksider III",
+        "Darksiders 3"
+      ],
+      "steamAppId": "606280"
+    },
+    {
+      "file": "darksiders-genesis.png",
+      "name": "Darksiders Genesis",
+      "aliases": [],
+      "steamAppId": "710920"
+    },
+    {
+      "file": "dave-the-diver.png",
+      "name": "Dave the Diver",
+      "aliases": [],
+      "steamAppId": "1868140"
+    },
+    {
+      "file": "dead-cells.png",
+      "name": "Dead Cells",
+      "aliases": [],
+      "steamAppId": "588650"
+    },
+    {
+      "file": "dead-island.png",
+      "name": "Dead Island",
+      "aliases": []
+    },
+    {
+      "file": "dead-island-definitive-edition.png",
+      "name": "Dead Island Definitive Edition",
+      "aliases": [],
+      "steamAppId": "383150"
+    },
+    {
+      "file": "dead-island-riptide.png",
+      "name": "Dead Island: Riptide",
+      "aliases": [
+        "Dead Island Riptide Definitive Edition"
+      ],
+      "steamAppId": "383180"
+    },
+    {
+      "file": "dead-space-2008.png",
+      "name": "Dead Space (2008)",
+      "aliases": [
+        "Dead Space"
+      ],
+      "steamAppId": "17470"
+    },
+    {
+      "file": "dead-space-2.png",
+      "name": "Dead Space 2",
+      "aliases": [
+        "Dead Space II"
+      ],
+      "steamAppId": "47780"
+    },
+    {
+      "file": "deadpool.png",
+      "name": "Deadpool",
+      "aliases": []
+    },
+    {
+      "file": "deathloop.png",
+      "name": "Deathloop",
+      "aliases": [],
+      "steamAppId": "1252330"
+    },
+    {
+      "file": "death-s-door.png",
+      "name": "Death's Door",
+      "aliases": [],
+      "steamAppId": "894020"
+    },
+    {
+      "file": "death-s-gambit-afterlife.png",
+      "name": "Death's Gambit: Afterlife",
+      "aliases": [],
+      "steamAppId": "356650"
+    },
+    {
+      "file": "death-stranding.png",
+      "name": "Death Stranding",
+      "aliases": [
+        "Death Stranding Director's Cut"
+      ],
+      "steamAppId": "1850570"
+    },
+    {
+      "file": "definitely-not-fried-chicken.png",
+      "name": "Definitely Not Fried Chicken",
+      "aliases": [],
+      "steamAppId": "1036240"
+    },
+    {
+      "file": "detroit-become-human.png",
+      "name": "Detroit: Become Human",
+      "aliases": [],
+      "steamAppId": "1222140"
+    },
+    {
+      "file": "deus-ex-human-revolution-director-s-cut.png",
+      "name": "Deus Ex: Human Revolution - Director's Cut",
+      "aliases": [
+        "Deus Ex: Human Revolution"
+      ],
+      "steamAppId": "238010"
+    },
+    {
+      "file": "deus-ex-mankind-divided.png",
+      "name": "Deus Ex: Mankind Divided",
+      "aliases": [
+        "Deus Ex Mankind Diveded"
+      ],
+      "steamAppId": "337000"
+    },
+    {
+      "file": "devil-may-cry-hd-collection.png",
+      "name": "Devil May Cry HD Collection",
+      "aliases": [],
+      "steamAppId": "631510"
+    },
+    {
+      "file": "dirt-3-complete-edition.png",
+      "name": "DiRT 3 Complete Edition",
+      "aliases": [
+        "DiRT 3",
+        "DiRT III",
+        "DiRT III Complete Edition"
+      ]
+    },
+    {
+      "file": "diablo-iv.png",
+      "name": "Diablo IV",
+      "aliases": [
+        "Diablo 4"
+      ],
+      "steamAppId": "2344520"
+    },
+    {
+      "file": "diablo-ii-resurrected.png",
+      "name": "Diablo II: Resurrected",
+      "aliases": [
+        "Diablo 2 Resurrected",
+        "Diablo 2: Resurrected - Infernal Edition",
+        "Diablo II: Resurrected - Infernal Edition"
+      ],
+      "steamAppId": "2536520"
+    },
+    {
+      "file": "digimon-story-cyber-sleuth-complete-edition.png",
+      "name": "Digimon Story Cyber Sleuth: Complete Edition",
+      "aliases": [],
+      "steamAppId": "1042550"
+    },
+    {
+      "file": "digimon-world-next-order.png",
+      "name": "Digimon World: Next Order",
+      "aliases": [],
+      "steamAppId": "1530160"
+    },
+    {
+      "file": "diplomacy-is-not-an-option.png",
+      "name": "Diplomacy is Not an Option",
+      "aliases": [],
+      "steamAppId": "1272320"
+    },
+    {
+      "file": "dirt-rally-2-0.png",
+      "name": "DiRT Rally 2.0",
+      "aliases": [
+        "Dirt 2",
+        "Dirt II",
+        "DiRT Rally 2",
+        "DiRT Rally II"
+      ],
+      "steamAppId": "690790"
+    },
+    {
+      "file": "dishonored.png",
+      "name": "Dishonored",
+      "aliases": [
+        "dishonored definitive",
+        "Dishonored Definitive Edition"
+      ],
+      "steamAppId": "205100"
+    },
+    {
+      "file": "divinum.png",
+      "name": "Divinum",
+      "aliases": [],
+      "steamAppId": "1148130"
+    },
+    {
+      "file": "dogfight-1942.png",
+      "name": "Dogfight 1942",
+      "aliases": [],
+      "steamAppId": "217790"
+    },
+    {
+      "file": "doom-2016.png",
+      "name": "DOOM (2016)",
+      "aliases": [
+        "Doom"
+      ],
+      "steamAppId": "379720"
+    },
+    {
+      "file": "doom-3-bfg-edition.png",
+      "name": "DOOM 3: BFG Edition",
+      "aliases": [
+        "DOOM 3",
+        "Doom 3 BFG",
+        "DOOM III",
+        "Doom III BFG",
+        "DOOM III: BFG Edition"
+      ],
+      "steamAppId": "208200"
+    },
+    {
+      "file": "doom-the-dark-ages.png",
+      "name": "DOOM: The Dark Ages",
+      "aliases": [
+        "Doom Dark Age"
+      ],
+      "steamAppId": "3017860"
+    },
+    {
+      "file": "doom-eternal.png",
+      "name": "DOOM Eternal",
+      "aliases": [],
+      "steamAppId": "782330"
+    },
+    {
+      "file": "dragon-age-ii.png",
+      "name": "Dragon Age II",
+      "aliases": [
+        "Dragon Age 2"
+      ],
+      "steamAppId": "1238040"
+    },
+    {
+      "file": "dragon-age-inquisition.png",
+      "name": "Dragon Age: Inquisition",
+      "aliases": [],
+      "steamAppId": "1222690"
+    },
+    {
+      "file": "dragon-age-origins.png",
+      "name": "Dragon Age: Origins",
+      "aliases": [
+        "Dragon Age: Origins - Ultimate Edition"
+      ],
+      "steamAppId": "47810"
+    },
+    {
+      "file": "dragon-age-the-veilguard.png",
+      "name": "Dragon Age: The Veilguard",
+      "aliases": [
+        "Dragon Age The Veilguard – Deluxe Edition"
+      ],
+      "steamAppId": "1845910"
+    },
+    {
+      "file": "dragon-s-dogma-2.png",
+      "name": "Dragon's Dogma 2",
+      "aliases": [
+        "Dragon's Dogma II"
+      ],
+      "steamAppId": "2054970"
+    },
+    {
+      "file": "dragon-s-dogma-dark-arisen.png",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "aliases": [],
+      "steamAppId": "367500"
+    },
+    {
+      "file": "dredge.png",
+      "name": "DREDGE",
+      "aliases": [],
+      "steamAppId": "1562430"
+    },
+    {
+      "file": "driver-san-francisco.png",
+      "name": "Driver: San Francisco",
+      "aliases": []
+    },
+    {
+      "file": "duke-nukem-forever.png",
+      "name": "Duke Nukem Forever",
+      "aliases": [
+        "Duke Nukem"
+      ],
+      "steamAppId": "57900"
+    },
+    {
+      "file": "duke-nukem-forever-2.png",
+      "name": "Duke Nukem Forever",
+      "aliases": [
+        "Duke Nukem"
+      ],
+      "steamAppId": "57900"
+    },
+    {
+      "file": "dune-awakening.png",
+      "name": "Dune: Awakening",
+      "aliases": [
+        "Dune Awaking"
+      ],
+      "steamAppId": "1172710"
+    },
+    {
+      "file": "dune-spice-wars.png",
+      "name": "Dune: Spice Wars",
+      "aliases": [],
+      "steamAppId": "1605220"
+    },
+    {
+      "file": "dying-light.png",
+      "name": "Dying Light",
+      "aliases": [],
+      "steamAppId": "239140"
+    },
+    {
+      "file": "earthlock.png",
+      "name": "EARTHLOCK",
+      "aliases": [],
+      "steamAppId": "761030"
+    },
+    {
+      "file": "earthlock-2.png",
+      "name": "EARTHLOCK 2",
+      "aliases": [
+        "Earthlock II"
+      ],
+      "steamAppId": "826640"
+    },
+    {
+      "file": "enslaved-odyssey-to-the-west.png",
+      "name": "Enslaved: Odyssey to the West",
+      "aliases": [
+        "Enslaved",
+        "Enslaved: Odyssey to the West Premium Edition"
+      ],
+      "steamAppId": "245280"
+    },
+    {
+      "file": "enslaved-odyssey-to-the-west-2.png",
+      "name": "Enslaved: Odyssey to the West",
+      "aliases": [
+        "Enslaved",
+        "Enslaved: Odyssey to the West Premium Edition"
+      ],
+      "steamAppId": "245280"
+    },
+    {
+      "file": "echo.png",
+      "name": "ECHO",
+      "aliases": [],
+      "steamAppId": "551770"
+    },
+    {
+      "file": "echoes-of-the-end.png",
+      "name": "Echoes of the End",
+      "aliases": [
+        "Echoes of the End Enhanced Edition"
+      ],
+      "steamAppId": "2821610"
+    },
+    {
+      "file": "eisenhorn-xenos.png",
+      "name": "Eisenhorn: XENOS",
+      "aliases": []
+    },
+    {
+      "file": "enderal-forgotten-stories.png",
+      "name": "Enderal: Forgotten Stories",
+      "aliases": [
+        "Enderal Forgotten Stories (Special Edition)"
+      ],
+      "steamAppId": "933480"
+    },
+    {
+      "file": "enderal-forgotten-stories-2.png",
+      "name": "Enderal: Forgotten Stories",
+      "aliases": [
+        "Enderal Forgotten Stories (Special Edition)"
+      ],
+      "steamAppId": "933480"
+    },
+    {
+      "file": "enemy-front.png",
+      "name": "Enemy Front",
+      "aliases": [],
+      "steamAppId": "256190"
+    },
+    {
+      "file": "enshrouded.png",
+      "name": "Enshrouded",
+      "aliases": [
+        "Enshrouded 1",
+        "Enshrouded A",
+        "Enshrouded I"
+      ],
+      "steamAppId": "1203620"
+    },
+    {
+      "file": "enshrouded-2.png",
+      "name": "Enshrouded",
+      "aliases": [
+        "Enshrouded 1",
+        "Enshrouded A",
+        "Enshrouded I"
+      ],
+      "steamAppId": "1203620"
+    },
+    {
+      "file": "enter-the-matrix.png",
+      "name": "Enter the Matrix",
+      "aliases": []
+    },
+    {
+      "file": "exanima.png",
+      "name": "Exanima",
+      "aliases": [],
+      "steamAppId": "362490"
+    },
+    {
+      "file": "clair-obscur-expedition-33.png",
+      "name": "Clair Obscur: Expedition 33",
+      "aliases": [
+        "Expedition 33"
+      ],
+      "steamAppId": "1903340"
+    },
+    {
+      "file": "f-22-lightning-3.png",
+      "name": "F-22 Lightning 3",
+      "aliases": [
+        "F-22 Lightning III"
+      ],
+      "steamAppId": "32730"
+    },
+    {
+      "file": "f-e-a-r.png",
+      "name": "F.E.A.R.",
+      "aliases": [
+        "F.E.A.R. Platinum"
+      ],
+      "steamAppId": "21090"
+    },
+    {
+      "file": "f-e-a-r-2-project-origin.png",
+      "name": "F.E.A.R. 2: Project Origin",
+      "aliases": [
+        "F.E.A.R. II Project Origin"
+      ],
+      "steamAppId": "16450"
+    },
+    {
+      "file": "f-e-a-r-3.png",
+      "name": "F.E.A.R. 3",
+      "aliases": [
+        "F.E.A.R. III",
+        "F3AR"
+      ],
+      "steamAppId": "21100"
+    },
+    {
+      "file": "ea-sports-fc-27.png",
+      "name": "EA SPORTS FC 27",
+      "aliases": [
+        "FC 27"
+      ],
+      "steamAppId": "4080220"
+    },
+    {
+      "file": "fifa-13.png",
+      "name": "FIFA 13",
+      "aliases": []
+    },
+    {
+      "file": "fifa-99.png",
+      "name": "FIFA 99",
+      "aliases": []
+    },
+    {
+      "file": "fifa-street.png",
+      "name": "FIFA Street",
+      "aliases": [
+        "FIFA Street 2012"
+      ]
+    },
+    {
+      "file": "final-fantasy-vii-rebirth.png",
+      "name": "Final Fantasy VII Rebirth",
+      "aliases": [
+        "Final Fantasy 7 Rebirth",
+        "FINAL FANTASY 7 REBIRTH N",
+        "FINAL FANTASY VII REBIRTH N"
+      ],
+      "steamAppId": "2909400"
+    },
+    {
+      "file": "final-fantasy-vii-remake-intergrade.png",
+      "name": "Final Fantasy VII Remake Intergrade",
+      "aliases": [
+        "Final Fantasy 7 Remake",
+        "FINAL FANTASY 7 REMAKE INTERGRADE",
+        "Final Fantasy VII Remake"
+      ],
+      "steamAppId": "1462040"
+    },
+    {
+      "file": "2006-fifa-world-cup.png",
+      "name": "2006 FIFA World Cup",
+      "aliases": [
+        "FIFA World Cup 2006",
+        "FWC 06"
+      ]
+    },
+    {
+      "file": "2002-fifa-world-cup.png",
+      "name": "2002 FIFA World Cup",
+      "aliases": [
+        "Fifa WC 2002",
+        "FIFA World Cup 2002"
+      ]
+    },
+    {
+      "file": "fallout-4.png",
+      "name": "Fallout 4",
+      "aliases": [
+        "Fallout IV"
+      ],
+      "steamAppId": "377160"
+    },
+    {
+      "file": "fallout-new-vegas.png",
+      "name": "Fallout: New Vegas",
+      "aliases": [
+        "fallout_new_vegas-square"
+      ],
+      "steamAppId": "22380"
+    },
+    {
+      "file": "far-cry-4.png",
+      "name": "Far Cry 4",
+      "aliases": [
+        "Far Cry IV"
+      ],
+      "steamAppId": "298110"
+    },
+    {
+      "file": "far-cry-5.png",
+      "name": "Far Cry 5",
+      "aliases": [
+        "Far Cry V"
+      ],
+      "steamAppId": "552520"
+    },
+    {
+      "file": "far-cry-6.png",
+      "name": "Far Cry 6",
+      "aliases": [
+        "Far Cry VI"
+      ],
+      "steamAppId": "2369390"
+    },
+    {
+      "file": "far-cry-primal.png",
+      "name": "Far Cry Primal",
+      "aliases": [],
+      "steamAppId": "371660"
+    },
+    {
+      "file": "far-cry-2.png",
+      "name": "Far Cry 2",
+      "aliases": [
+        "Far Cry 2: Fortune's Edition",
+        "Far Cry II",
+        "Far Cry II: Fortune's Edition"
+      ],
+      "steamAppId": "19900"
+    },
+    {
+      "file": "final-fantasy-xiv-online.png",
+      "name": "Final Fantasy XIV Online",
+      "aliases": [
+        "FFXIV"
+      ],
+      "steamAppId": "39210"
+    },
+    {
+      "file": "final-fantasy-xv-windows-edition.png",
+      "name": "Final Fantasy XV Windows Edition",
+      "aliases": [
+        "Final Fantasy XV",
+        "final fantasy xv windows"
+      ],
+      "steamAppId": "637650"
+    },
+    {
+      "file": "fire-commander.png",
+      "name": "Fire Commander",
+      "aliases": [],
+      "steamAppId": "1362560"
+    },
+    {
+      "file": "firewatch.png",
+      "name": "Firewatch",
+      "aliases": [],
+      "steamAppId": "383870"
+    },
+    {
+      "file": "flashing-lights.png",
+      "name": "Flashing Lights",
+      "aliases": [],
+      "steamAppId": "605740"
+    },
+    {
+      "file": "flatout-2.png",
+      "name": "FlatOut 2",
+      "aliases": [
+        "FlatOut II"
+      ],
+      "steamAppId": "2990"
+    },
+    {
+      "file": "formula-legends.png",
+      "name": "Formula Legends",
+      "aliases": [],
+      "steamAppId": "3194360"
+    },
+    {
+      "file": "fortnite.png",
+      "name": "Fortnite",
+      "aliases": []
+    },
+    {
+      "file": "forza-horizon-5.png",
+      "name": "Forza Horizon 5",
+      "aliases": [
+        "Forza Horizon V"
+      ],
+      "steamAppId": "1551360"
+    },
+    {
+      "file": "forza-horizon-6.png",
+      "name": "Forza Horizon 6",
+      "aliases": [
+        "Forza Horizon 6 A",
+        "Forza Horizon 6 Premium",
+        "Forza Horizon 6 Premium Edition",
+        "Forza Horizon VI",
+        "Forza Horizon VI A",
+        "Forza Horizon VI Premium",
+        "Forza Horizon VI Premium Edition"
+      ],
+      "steamAppId": "2483190"
+    },
+    {
+      "file": "forza-horizon-6-2.png",
+      "name": "Forza Horizon 6",
+      "aliases": [
+        "Forza Horizon 6 A",
+        "Forza Horizon 6 Premium",
+        "Forza Horizon 6 Premium Edition",
+        "Forza Horizon VI",
+        "Forza Horizon VI A",
+        "Forza Horizon VI Premium",
+        "Forza Horizon VI Premium Edition"
+      ],
+      "steamAppId": "2483190"
+    },
+    {
+      "file": "forza-horizon-6-3.png",
+      "name": "Forza Horizon 6",
+      "aliases": [
+        "Forza Horizon 6 A",
+        "Forza Horizon 6 Premium",
+        "Forza Horizon 6 Premium Edition",
+        "Forza Horizon VI",
+        "Forza Horizon VI A",
+        "Forza Horizon VI Premium",
+        "Forza Horizon VI Premium Edition"
+      ],
+      "steamAppId": "2483190"
+    },
+    {
+      "file": "frostpunk.png",
+      "name": "Frostpunk",
+      "aliases": [],
+      "steamAppId": "323190"
+    },
+    {
+      "file": "frostpunk-2.png",
+      "name": "Frostpunk 2",
+      "aliases": [
+        "Frostpunk II"
+      ],
+      "steamAppId": "1601580"
+    },
+    {
+      "file": "frozenheim.png",
+      "name": "Frozenheim",
+      "aliases": [],
+      "steamAppId": "1134100"
+    },
+    {
+      "file": "goals.png",
+      "name": "GOALS",
+      "aliases": [],
+      "steamAppId": "2753000"
+    },
+    {
+      "file": "grid-autosport.png",
+      "name": "GRID Autosport",
+      "aliases": [],
+      "steamAppId": "255220"
+    },
+    {
+      "file": "race-driver-grid.png",
+      "name": "Race Driver: GRID",
+      "aliases": [
+        "Grid",
+        "GRID (2008)"
+      ]
+    },
+    {
+      "file": "grand-theft-auto-2.png",
+      "name": "Grand Theft Auto 2",
+      "aliases": [
+        "Grand Theft Auto II",
+        "GTA 2",
+        "GTA II"
+      ]
+    },
+    {
+      "file": "grand-theft-auto-2-2.png",
+      "name": "Grand Theft Auto 2",
+      "aliases": [
+        "Grand Theft Auto II",
+        "GTA 2",
+        "GTA II"
+      ]
+    },
+    {
+      "file": "grand-theft-auto-iii.png",
+      "name": "Grand Theft Auto III",
+      "aliases": [
+        "Grand Theft Auto 3",
+        "GTA 3",
+        "GTA III"
+      ],
+      "steamAppId": "12100"
+    },
+    {
+      "file": "grand-theft-auto-san-andreas.png",
+      "name": "Grand Theft Auto: San Andreas",
+      "aliases": [
+        "GTA SA",
+        "GTA San Andreas"
+      ],
+      "steamAppId": "12120"
+    },
+    {
+      "file": "grand-theft-auto-v.png",
+      "name": "Grand Theft Auto V",
+      "aliases": [
+        "Grand Theft Auto 5",
+        "Grand Theft Auto 5 Enhanced",
+        "Grand Theft Auto 5 Legacy",
+        "Grand Theft Auto V Enhanced",
+        "Grand Theft Auto V Legacy",
+        "GTA 5",
+        "GTA V"
+      ],
+      "steamAppId": "271590"
+    },
+    {
+      "file": "grand-theft-auto-vice-city.png",
+      "name": "Grand Theft Auto: Vice City",
+      "aliases": [
+        "GTA VC",
+        "GTA Vice City"
+      ],
+      "steamAppId": "12110"
+    },
+    {
+      "file": "gta-vice-city-nextgen-edition.png",
+      "name": "GTA Vice City Nextgen Edition",
+      "aliases": []
+    },
+    {
+      "file": "grand-theft-auto.png",
+      "name": "Grand Theft Auto",
+      "aliases": [
+        "GTA 1",
+        "GTA I"
+      ]
+    },
+    {
+      "file": "grand-theft-auto-iii-the-definitive-edition.png",
+      "name": "Grand Theft Auto III - The Definitive Edition",
+      "aliases": [
+        "Grand Theft Auto 3 - The Definitive Edition",
+        "GTA 3 Definitive Edition",
+        "GTA III Definitive Edition"
+      ],
+      "steamAppId": "1546970"
+    },
+    {
+      "file": "grand-theft-auto-iv-the-complete-edition.png",
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "aliases": [
+        "Grand Theft Auto 4",
+        "Grand Theft Auto 4 The Complete Edition",
+        "Grand Theft Auto IV",
+        "GTA 4",
+        "GTA IV"
+      ],
+      "steamAppId": "12210"
+    },
+    {
+      "file": "grand-theft-auto-san-andreas-the-definitive-edition.png",
+      "name": "Grand Theft Auto: San Andreas - The Definitive Edition",
+      "aliases": [
+        "GTA San Andreas Definitive Edition"
+      ],
+      "steamAppId": "1547000"
+    },
+    {
+      "file": "grand-theft-auto-vice-city-the-definitive-edition.png",
+      "name": "Grand Theft Auto: Vice City - The Definitive Edition",
+      "aliases": [
+        "gta vice city definitive",
+        "GTA Vice City Definitive Edition"
+      ],
+      "steamAppId": "1546990"
+    },
+    {
+      "file": "gtr-evolution.png",
+      "name": "GTR Evolution",
+      "aliases": [
+        "GTR Evolution Expansion Pack for RACE 07"
+      ],
+      "steamAppId": "8660"
+    },
+    {
+      "file": "gamedec.png",
+      "name": "Gamedec",
+      "aliases": [],
+      "steamAppId": "917720"
+    },
+    {
+      "file": "gang-beasts.png",
+      "name": "Gang Beasts",
+      "aliases": [],
+      "steamAppId": "285900"
+    },
+    {
+      "file": "ghostbusters-the-video-game-remastered.png",
+      "name": "Ghostbusters: The Video Game Remastered",
+      "aliases": [
+        "Ghostbusters Remastered"
+      ],
+      "steamAppId": "1449280"
+    },
+    {
+      "file": "ghostrunner.png",
+      "name": "Ghostrunner",
+      "aliases": [],
+      "steamAppId": "1139900"
+    },
+    {
+      "file": "ghostwire-tokyo.png",
+      "name": "Ghostwire: Tokyo",
+      "aliases": [
+        "Ghostwire"
+      ],
+      "steamAppId": "1475810"
+    },
+    {
+      "file": "gothic-1-classic.png",
+      "name": "Gothic 1 Classic",
+      "aliases": [
+        "Gothic",
+        "Gothic Classic",
+        "Gothic I Classic"
+      ],
+      "steamAppId": "65540"
+    },
+    {
+      "file": "graveyard-keeper.png",
+      "name": "Graveyard Keeper",
+      "aliases": [],
+      "steamAppId": "599140"
+    },
+    {
+      "file": "greak-memories-of-azur.png",
+      "name": "Greak: Memories of Azur",
+      "aliases": [],
+      "steamAppId": "1311070"
+    },
+    {
+      "file": "green-hell.png",
+      "name": "Green Hell",
+      "aliases": [],
+      "steamAppId": "815370"
+    },
+    {
+      "file": "grim-dawn.png",
+      "name": "Grim Dawn",
+      "aliases": [],
+      "steamAppId": "219990"
+    },
+    {
+      "file": "grounded-2.png",
+      "name": "Grounded 2",
+      "aliases": [
+        "Grounded II"
+      ],
+      "steamAppId": "2661300"
+    },
+    {
+      "file": "gujian-3.png",
+      "name": "Gujian 3",
+      "aliases": [
+        "Gu Jian Qi Tan 3",
+        "Gu Jian Qi Tan III",
+        "gujian III"
+      ],
+      "steamAppId": "994280"
+    },
+    {
+      "file": "gujian-3-2.png",
+      "name": "Gujian 3",
+      "aliases": [
+        "Gu Jian Qi Tan 3",
+        "Gu Jian Qi Tan III",
+        "gujian III"
+      ],
+      "steamAppId": "994280"
+    },
+    {
+      "file": "the-house-of-the-dead-2.png",
+      "name": "The House of the Dead 2",
+      "aliases": [
+        "HOTD 2",
+        "HOTD II",
+        "House of the Dead 2",
+        "The House of the Dead 2: Remake",
+        "The House of the Dead II",
+        "The House of the Dead II: Remake"
+      ],
+      "steamAppId": "3376690"
+    },
+    {
+      "file": "hades.png",
+      "name": "Hades",
+      "aliases": [],
+      "steamAppId": "1145360"
+    },
+    {
+      "file": "hades-ii.png",
+      "name": "Hades II",
+      "aliases": [
+        "Hades 2"
+      ],
+      "steamAppId": "1145350"
+    },
+    {
+      "file": "half-life-2.png",
+      "name": "Half-Life 2",
+      "aliases": [
+        "Half Life II"
+      ],
+      "steamAppId": "220"
+    },
+    {
+      "file": "half-life-2-mmod.png",
+      "name": "Half-Life 2: MMod",
+      "aliases": [
+        "Half Life MMOD",
+        "Half-Life II: MMod"
+      ],
+      "steamAppId": "1761270"
+    },
+    {
+      "file": "half-life.png",
+      "name": "Half-Life",
+      "aliases": [],
+      "steamAppId": "70"
+    },
+    {
+      "file": "hard-reset.png",
+      "name": "Hard Reset",
+      "aliases": [
+        "Hard Reset Redux"
+      ],
+      "steamAppId": "407810"
+    },
+    {
+      "file": "harry-potter-and-the-chamber-of-secrets.png",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "aliases": []
+    },
+    {
+      "file": "harry-potter-and-the-deathly-hallows-part-1.png",
+      "name": "Harry Potter and the Deathly Hallows: Part 1",
+      "aliases": [
+        "Harry Potter and the Deathly Hallows Part I"
+      ]
+    },
+    {
+      "file": "harry-potter-and-the-deathly-hallows-part-2.png",
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "aliases": [
+        "Harry Potter and the Deathly Hallows Part II"
+      ]
+    },
+    {
+      "file": "harry-potter-and-the-prisoner-of-azkaban.png",
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "aliases": [
+        "HP 3",
+        "HP III"
+      ]
+    },
+    {
+      "file": "harry-potter-and-the-sorcerer-s-stone.png",
+      "name": "Harry Potter and the Sorcerer's Stone",
+      "aliases": [
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    {
+      "file": "have-a-nice-death.png",
+      "name": "Have a Nice Death",
+      "aliases": [],
+      "steamAppId": "1740720"
+    },
+    {
+      "file": "tom-clancy-s-h-a-w-x-2.png",
+      "name": "Tom Clancy's H.A.W.X 2",
+      "aliases": [
+        "HAWX 2",
+        "HAWX II",
+        "Tom Clancy's H.A.W.X II"
+      ]
+    },
+    {
+      "file": "heaven-dust.png",
+      "name": "Heaven Dust",
+      "aliases": [],
+      "steamAppId": "1032590"
+    },
+    {
+      "file": "heavy-rain.png",
+      "name": "Heavy Rain",
+      "aliases": [],
+      "steamAppId": "960910"
+    },
+    {
+      "file": "hellblade-senua-s-sacrifice.png",
+      "name": "Hellblade: Senua's Sacrifice",
+      "aliases": [
+        "Hell Blade"
+      ],
+      "steamAppId": "414340"
+    },
+    {
+      "file": "hero-siege.png",
+      "name": "Hero Siege",
+      "aliases": [],
+      "steamAppId": "269210"
+    },
+    {
+      "file": "hitman-blood-money.png",
+      "name": "Hitman: Blood Money",
+      "aliases": [],
+      "steamAppId": "6860"
+    },
+    {
+      "file": "hogwarts-legacy.png",
+      "name": "Hogwarts Legacy",
+      "aliases": [
+        "Hogwarts Legacy 1",
+        "Hogwarts Legacy I"
+      ],
+      "steamAppId": "990080"
+    },
+    {
+      "file": "hogwarts-legacy-2.png",
+      "name": "Hogwarts Legacy",
+      "aliases": [
+        "Hogwarts Legacy 1",
+        "Hogwarts Legacy I"
+      ],
+      "steamAppId": "990080"
+    },
+    {
+      "file": "hollow-knight.png",
+      "name": "Hollow Knight",
+      "aliases": [],
+      "steamAppId": "367520"
+    },
+    {
+      "file": "hollow-knight-silksong.png",
+      "name": "Hollow Knight: Silksong",
+      "aliases": [],
+      "steamAppId": "1030300"
+    },
+    {
+      "file": "homefront.png",
+      "name": "Homefront",
+      "aliases": [],
+      "steamAppId": "55100"
+    },
+    {
+      "file": "house-flipper.png",
+      "name": "House Flipper",
+      "aliases": [],
+      "steamAppId": "613100"
+    },
+    {
+      "file": "hulk.png",
+      "name": "Hulk",
+      "aliases": [
+        "Hulk (2003)"
+      ]
+    },
+    {
+      "file": "inside.png",
+      "name": "INSIDE",
+      "aliases": [],
+      "steamAppId": "304430"
+    },
+    {
+      "file": "immortals-fenyx-rising.png",
+      "name": "Immortals Fenyx Rising",
+      "aliases": [],
+      "steamAppId": "2221920"
+    },
+    {
+      "file": "into-the-flames.png",
+      "name": "Into the Flames",
+      "aliases": [],
+      "steamAppId": "1222300"
+    },
+    {
+      "file": "insurgency-sandstorm.png",
+      "name": "Insurgency: Sandstorm",
+      "aliases": [],
+      "steamAppId": "581320"
+    },
+    {
+      "file": "inversion.png",
+      "name": "Inversion",
+      "aliases": [],
+      "steamAppId": "212410"
+    },
+    {
+      "file": "isonzo.png",
+      "name": "Isonzo",
+      "aliases": [],
+      "steamAppId": "1556790"
+    },
+    {
+      "file": "jfk-reloaded.png",
+      "name": "JFK Reloaded",
+      "aliases": [
+        "JFK"
+      ]
+    },
+    {
+      "file": "james-cameron-s-avatar-the-game.png",
+      "name": "James Cameron's Avatar: The Game",
+      "aliases": []
+    },
+    {
+      "file": "juiced-2-hot-import-nights.png",
+      "name": "Juiced 2: Hot Import Nights",
+      "aliases": [
+        "Juiced II Hot Import Nights"
+      ]
+    },
+    {
+      "file": "just-cause-2.png",
+      "name": "Just Cause 2",
+      "aliases": [
+        "Just Cause II"
+      ],
+      "steamAppId": "8190"
+    },
+    {
+      "file": "kabus-22.png",
+      "name": "Kabus 22",
+      "aliases": [
+        "Kabus 22-1"
+      ]
+    },
+    {
+      "file": "kabus-22-2.png",
+      "name": "Kabus 22",
+      "aliases": [
+        "Kabus 22-1"
+      ]
+    },
+    {
+      "file": "kane-and-lynch-2-dog-days.png",
+      "name": "Kane & Lynch 2: Dog Days",
+      "aliases": [
+        "Kane & Lynch II Dog Days"
+      ],
+      "steamAppId": "28000"
+    },
+    {
+      "file": "kane-and-lynch-dead-men.png",
+      "name": "Kane & Lynch: Dead Men",
+      "aliases": [],
+      "steamAppId": "8080"
+    },
+    {
+      "file": "kanjozoku-game.png",
+      "name": "Kanjozoku Game レーサー",
+      "aliases": [],
+      "steamAppId": "2073470"
+    },
+    {
+      "file": "kena-bridge-of-spirits.png",
+      "name": "Kena: Bridge of Spirits",
+      "aliases": [],
+      "steamAppId": "1954200"
+    },
+    {
+      "file": "kenshi.png",
+      "name": "Kenshi",
+      "aliases": [],
+      "steamAppId": "233860"
+    },
+    {
+      "file": "killzone-shadow-fall.png",
+      "name": "Killzone Shadow Fall",
+      "aliases": []
+    },
+    {
+      "file": "kingdom-come-deliverance.png",
+      "name": "Kingdom Come: Deliverance",
+      "aliases": [],
+      "steamAppId": "379430"
+    },
+    {
+      "file": "kingdom-come-deliverance-ii.png",
+      "name": "Kingdom Come: Deliverance II",
+      "aliases": [
+        "Kingdom Come Deliverance 2"
+      ],
+      "steamAppId": "1771300"
+    },
+    {
+      "file": "kingdoms-of-amalur-reckoning.png",
+      "name": "Kingdoms of Amalur: Reckoning",
+      "aliases": [
+        "Kingdoms of Amalur: Re-Reckoning"
+      ],
+      "steamAppId": "102500"
+    },
+    {
+      "file": "kovaak-s.png",
+      "name": "KovaaK's",
+      "aliases": [],
+      "steamAppId": "824270"
+    },
+    {
+      "file": "l-a-noire.png",
+      "name": "L.A. Noire",
+      "aliases": [],
+      "steamAppId": "110800"
+    },
+    {
+      "file": "lego-batman-the-videogame.png",
+      "name": "LEGO Batman: The Videogame",
+      "aliases": [],
+      "steamAppId": "21000"
+    },
+    {
+      "file": "lego-batman-2-dc-super-heroes.png",
+      "name": "LEGO Batman 2: DC Super Heroes",
+      "aliases": [
+        "LEGO Batman II: DC Super Heroes"
+      ],
+      "steamAppId": "213330"
+    },
+    {
+      "file": "lego-batman-3-beyond-gotham.png",
+      "name": "LEGO Batman 3: Beyond Gotham",
+      "aliases": [
+        "LEGO Batman III: Beyond Gotham"
+      ],
+      "steamAppId": "313690"
+    },
+    {
+      "file": "lego-batman-legacy-of-the-dark-knight.png",
+      "name": "LEGO Batman: Legacy of the Dark Knight",
+      "aliases": [],
+      "steamAppId": "2215200"
+    },
+    {
+      "file": "lego-builder-s-journey.png",
+      "name": "LEGO Builder's Journey",
+      "aliases": [],
+      "steamAppId": "1544360"
+    },
+    {
+      "file": "lego-harry-potter-collection.png",
+      "name": "LEGO Harry Potter Collection",
+      "aliases": [],
+      "steamAppId": "2950340"
+    },
+    {
+      "file": "lego-marvel-super-heroes.png",
+      "name": "LEGO Marvel Super Heroes",
+      "aliases": [
+        "LEGO Marvel"
+      ],
+      "steamAppId": "249130"
+    },
+    {
+      "file": "lego-2k-drive.png",
+      "name": "LEGO 2K Drive",
+      "aliases": [
+        "lego 2k",
+        "Lego Drive 2K"
+      ]
+    },
+    {
+      "file": "lego-the-lord-of-the-rings.png",
+      "name": "LEGO The Lord of the Rings",
+      "aliases": [
+        "Lego Lord of the Rings"
+      ],
+      "steamAppId": "214510"
+    },
+    {
+      "file": "lego-the-hobbit.png",
+      "name": "LEGO The Hobbit",
+      "aliases": [],
+      "steamAppId": "285160"
+    },
+    {
+      "file": "the-lord-of-the-rings-war-in-the-north.png",
+      "name": "The Lord of the Rings: War in the North",
+      "aliases": [
+        "Lord of the Rings: War in the North",
+        "LOTR War in the North"
+      ],
+      "steamAppId": "2523770"
+    },
+    {
+      "file": "last-epoch.png",
+      "name": "Last Epoch",
+      "aliases": [],
+      "steamAppId": "899770"
+    },
+    {
+      "file": "the-legend-of-zelda-ocarina-of-time.png",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "aliases": [
+        "Legend of Zelda - Ocarina of Time"
+      ]
+    },
+    {
+      "file": "let-s-school.png",
+      "name": "Let's School",
+      "aliases": [],
+      "steamAppId": "1937500"
+    },
+    {
+      "file": "liar-s-bar.png",
+      "name": "Liar's Bar",
+      "aliases": [
+        "Liars Bar 2",
+        "Liars Bar II"
+      ],
+      "steamAppId": "3097560"
+    },
+    {
+      "file": "liar-s-bar-2.png",
+      "name": "Liar's Bar",
+      "aliases": [
+        "Liars Bar 2",
+        "Liars Bar II"
+      ],
+      "steamAppId": "3097560"
+    },
+    {
+      "file": "lies-of-p.png",
+      "name": "Lies of P",
+      "aliases": [],
+      "steamAppId": "1627720"
+    },
+    {
+      "file": "life-is-strange.png",
+      "name": "Life is Strange",
+      "aliases": [],
+      "steamAppId": "319630"
+    },
+    {
+      "file": "life-is-strange-2.png",
+      "name": "Life is Strange 2",
+      "aliases": [
+        "Life is Strange II"
+      ],
+      "steamAppId": "532210"
+    },
+    {
+      "file": "life-is-strange-before-the-storm.png",
+      "name": "Life is Strange: Before the Storm",
+      "aliases": [
+        "Life is Strange Before the Strorm"
+      ],
+      "steamAppId": "554620"
+    },
+    {
+      "file": "little-nightmares.png",
+      "name": "Little Nightmares",
+      "aliases": [],
+      "steamAppId": "424840"
+    },
+    {
+      "file": "little-nightmares-ii.png",
+      "name": "Little Nightmares II",
+      "aliases": [
+        "Little Nightmares 2"
+      ],
+      "steamAppId": "860510"
+    },
+    {
+      "file": "little-nightmares-enhanced-edition.png",
+      "name": "Little Nightmares Enhanced Edition",
+      "aliases": [],
+      "steamAppId": "424840"
+    },
+    {
+      "file": "live-for-speed.png",
+      "name": "Live for Speed",
+      "aliases": []
+    },
+    {
+      "file": "lords-of-the-fallen.png",
+      "name": "Lords of the Fallen",
+      "aliases": [
+        "Lord of the Fallen"
+      ],
+      "steamAppId": "1501750"
+    },
+    {
+      "file": "lucius.png",
+      "name": "Lucius",
+      "aliases": [],
+      "steamAppId": "218640"
+    },
+    {
+      "file": "lucius-ii.png",
+      "name": "Lucius II",
+      "aliases": [
+        "Lucius 2"
+      ],
+      "steamAppId": "296830"
+    },
+    {
+      "file": "lucius-iii.png",
+      "name": "Lucius III",
+      "aliases": [
+        "Lucius 3"
+      ],
+      "steamAppId": "513290"
+    },
+    {
+      "file": "the-lord-of-the-rings-the-return-of-the-king.png",
+      "name": "The Lord of the Rings: The Return of the King",
+      "aliases": [
+        "lord of the rings return of the king game",
+        "Lord of the Rings: The Return of the King"
+      ]
+    },
+    {
+      "file": "metal-gear-solid-v-the-phantom-pain.png",
+      "name": "Metal Gear Solid V: The Phantom Pain",
+      "aliases": [
+        "MGS Phantom of Pain",
+        "MGS Phantom Pain",
+        "MGS V"
+      ],
+      "steamAppId": "287700"
+    },
+    {
+      "file": "mortal-kombat-11.png",
+      "name": "Mortal Kombat 11",
+      "aliases": [
+        "MK 11"
+      ],
+      "steamAppId": "976310"
+    },
+    {
+      "file": "murdered-soul-suspect.png",
+      "name": "Murdered: Soul Suspect",
+      "aliases": [],
+      "steamAppId": "233290"
+    },
+    {
+      "file": "mad-games-tycoon-2.png",
+      "name": "Mad Games Tycoon 2",
+      "aliases": [
+        "Mad Games Tycoon II"
+      ],
+      "steamAppId": "1342330"
+    },
+    {
+      "file": "mad-max.png",
+      "name": "Mad Max",
+      "aliases": [],
+      "steamAppId": "234140"
+    },
+    {
+      "file": "mafia.png",
+      "name": "Mafia",
+      "aliases": [
+        "Mafia (2002)"
+      ],
+      "steamAppId": "40990"
+    },
+    {
+      "file": "mafia-definitive-edition.png",
+      "name": "Mafia: Definitive Edition",
+      "aliases": [
+        "Mafia 1 DE",
+        "Mafia 1 Definitive Edition",
+        "Mafia I DE",
+        "Mafia I Definitive Edition"
+      ],
+      "steamAppId": "1030840"
+    },
+    {
+      "file": "mafia-ii.png",
+      "name": "Mafia II",
+      "aliases": [
+        "Mafia 2"
+      ],
+      "steamAppId": "50130"
+    },
+    {
+      "file": "mafia-ii-definitive-edition.png",
+      "name": "Mafia II: Definitive Edition",
+      "aliases": [
+        "Mafia 2 DE",
+        "Mafia 2: Definitive Edition",
+        "Mafia II DE"
+      ],
+      "steamAppId": "1030830"
+    },
+    {
+      "file": "mafia-iii.png",
+      "name": "Mafia III",
+      "aliases": [
+        "Mafia 3"
+      ],
+      "steamAppId": "360430"
+    },
+    {
+      "file": "mafia-iii-definitive-edition.png",
+      "name": "Mafia III: Definitive Edition",
+      "aliases": [
+        "Mafia 3 DE",
+        "Mafia 3: Definitive Edition",
+        "Mafia III DE"
+      ],
+      "steamAppId": "360430"
+    },
+    {
+      "file": "mafia-the-old-country.png",
+      "name": "Mafia: The Old Country",
+      "aliases": [
+        "mafia the old country deluxe edition"
+      ],
+      "steamAppId": "1941540"
+    },
+    {
+      "file": "mafia-the-old-country-2.png",
+      "name": "Mafia: The Old Country",
+      "aliases": [
+        "mafia the old country deluxe edition"
+      ],
+      "steamAppId": "1941540"
+    },
+    {
+      "file": "manhunt.png",
+      "name": "Manhunt",
+      "aliases": [],
+      "steamAppId": "12130"
+    },
+    {
+      "file": "manhunt-2.png",
+      "name": "Manhunt 2",
+      "aliases": [
+        "Manhunt II"
+      ]
+    },
+    {
+      "file": "manor-lords.png",
+      "name": "Manor Lords",
+      "aliases": [],
+      "steamAppId": "1363080"
+    },
+    {
+      "file": "marlow-briggs-and-the-mask-of-death.png",
+      "name": "Marlow Briggs and the Mask of Death",
+      "aliases": [
+        "Marlow Briggs"
+      ],
+      "steamAppId": "249680"
+    },
+    {
+      "file": "marvel-s-guardians-of-the-galaxy.png",
+      "name": "Marvel's Guardians of the Galaxy",
+      "aliases": [],
+      "steamAppId": "1088850"
+    },
+    {
+      "file": "marvel-s-midnight-suns.png",
+      "name": "Marvel's Midnight Suns",
+      "aliases": [],
+      "steamAppId": "368260"
+    },
+    {
+      "file": "mass-effect.png",
+      "name": "Mass Effect",
+      "aliases": [],
+      "steamAppId": "17460"
+    },
+    {
+      "file": "mass-effect-2.png",
+      "name": "Mass Effect 2",
+      "aliases": [
+        "Mass Effect II"
+      ],
+      "steamAppId": "24980"
+    },
+    {
+      "file": "mass-effect-3.png",
+      "name": "Mass Effect 3",
+      "aliases": [
+        "Mass Effect III"
+      ],
+      "steamAppId": "1238020"
+    },
+    {
+      "file": "mass-effect-legendary-edition.png",
+      "name": "Mass Effect Legendary Edition",
+      "aliases": [],
+      "steamAppId": "1328670"
+    },
+    {
+      "file": "max-payne.png",
+      "name": "Max Payne",
+      "aliases": [],
+      "steamAppId": "12140"
+    },
+    {
+      "file": "max-payne-2-the-fall-of-max-payne.png",
+      "name": "Max Payne 2: The Fall of Max Payne",
+      "aliases": [
+        "Max Payne 2",
+        "Max Payne II",
+        "Max Payne II: The Fall of Max Payne"
+      ],
+      "steamAppId": "12150"
+    },
+    {
+      "file": "max-payne-3.png",
+      "name": "Max Payne 3",
+      "aliases": [
+        "Max Payne III"
+      ],
+      "steamAppId": "204100"
+    },
+    {
+      "file": "max-the-curse-of-brotherhood.png",
+      "name": "Max: The Curse of Brotherhood",
+      "aliases": [],
+      "steamAppId": "255390"
+    },
+    {
+      "file": "mercenaries-2-world-in-flames.png",
+      "name": "Mercenaries 2: World in Flames",
+      "aliases": [
+        "Mercenaries II - World in Flames"
+      ]
+    },
+    {
+      "file": "mexican-ninja.png",
+      "name": "Mexican Ninja",
+      "aliases": [],
+      "steamAppId": "3764970"
+    },
+    {
+      "file": "middle-earth-shadow-of-mordor.png",
+      "name": "Middle-earth: Shadow of Mordor",
+      "aliases": [],
+      "steamAppId": "241930"
+    },
+    {
+      "file": "middle-earth-shadow-of-war.png",
+      "name": "Middle-earth: Shadow of War",
+      "aliases": [],
+      "steamAppId": "356190"
+    },
+    {
+      "file": "midnight-club-2.png",
+      "name": "Midnight Club 2",
+      "aliases": [
+        "Midnight Club II"
+      ]
+    },
+    {
+      "file": "mirror-s-edge-catalyst.png",
+      "name": "Mirror's Edge Catalyst",
+      "aliases": [],
+      "steamAppId": "1233570"
+    },
+    {
+      "file": "moonlighter.png",
+      "name": "Moonlighter",
+      "aliases": [],
+      "steamAppId": "606150"
+    },
+    {
+      "file": "mortal-shell.png",
+      "name": "Mortal Shell",
+      "aliases": [],
+      "steamAppId": "1110910"
+    },
+    {
+      "file": "mother-russia-bleeds.png",
+      "name": "Mother Russia Bleeds",
+      "aliases": [],
+      "steamAppId": "361300"
+    },
+    {
+      "file": "motocross-madness-2.png",
+      "name": "Motocross Madness 2",
+      "aliases": [
+        "Motocross Madness II"
+      ]
+    },
+    {
+      "file": "mount-and-blade-ii-bannerlord.png",
+      "name": "Mount & Blade II: Bannerlord",
+      "aliases": [
+        "Bannerlord",
+        "Mount & Blade 2: Bannerlord",
+        "Mount and Blade Bannerlord 2",
+        "Mount and Blade Bannerlord II"
+      ],
+      "steamAppId": "261550"
+    },
+    {
+      "file": "mudrunner.png",
+      "name": "MudRunner",
+      "aliases": [
+        "Spintires: MudRunner"
+      ],
+      "steamAppId": "675010"
+    },
+    {
+      "file": "nba-2k13.png",
+      "name": "NBA 2K13",
+      "aliases": [
+        "NBA 2013"
+      ]
+    },
+    {
+      "file": "need-for-speed-carbon.png",
+      "name": "Need for Speed Carbon",
+      "aliases": [
+        "NFS Carbon"
+      ]
+    },
+    {
+      "file": "need-for-speed-carbon-redux.png",
+      "name": "Need for Speed Carbon Redux",
+      "aliases": [
+        "NFS Carbon Redux"
+      ]
+    },
+    {
+      "file": "need-for-speed-prostreet.png",
+      "name": "Need for Speed ProStreet",
+      "aliases": [
+        "NFS ProStreet"
+      ]
+    },
+    {
+      "file": "need-for-speed-underground.png",
+      "name": "Need for Speed Underground",
+      "aliases": [
+        "NFS Underground"
+      ]
+    },
+    {
+      "file": "need-for-speed-underground-2.png",
+      "name": "Need for Speed Underground 2",
+      "aliases": [
+        "Need for Speed Underground II",
+        "NFS Underground 2",
+        "NFS Underground II"
+      ]
+    },
+    {
+      "file": "need-for-speed-most-wanted-2005.png",
+      "name": "Need for Speed: Most Wanted (2005)",
+      "aliases": [
+        "Need for Speed Most Wanted",
+        "NFS Most Wanted"
+      ]
+    },
+    {
+      "file": "need-for-speed-undercover.png",
+      "name": "Need for Speed: Undercover",
+      "aliases": [
+        "NFS Undercover"
+      ]
+    },
+    {
+      "file": "necrovision.png",
+      "name": "NecroVisioN",
+      "aliases": [],
+      "steamAppId": "7860"
+    },
+    {
+      "file": "new-world-aeternum.png",
+      "name": "New World: Aeternum",
+      "aliases": [
+        "New World"
+      ],
+      "steamAppId": "1063730"
+    },
+    {
+      "file": "nier-automata.png",
+      "name": "NieR:Automata",
+      "aliases": [],
+      "steamAppId": "524220"
+    },
+    {
+      "file": "nine-sols.png",
+      "name": "Nine Sols",
+      "aliases": [],
+      "steamAppId": "1809540"
+    },
+    {
+      "file": "ninja-blade.png",
+      "name": "Ninja Blade",
+      "aliases": []
+    },
+    {
+      "file": "ninja-gaiden-2-black.png",
+      "name": "Ninja Gaiden 2 Black",
+      "aliases": [
+        "ninja gaiden 2 black 2",
+        "ninja gaiden 2 black II",
+        "ninja gaiden II black",
+        "ninja gaiden II black 2"
+      ],
+      "steamAppId": "3287520"
+    },
+    {
+      "file": "ninja-gaiden-2-black-2.png",
+      "name": "Ninja Gaiden 2 Black",
+      "aliases": [
+        "ninja gaiden 2 black 2",
+        "ninja gaiden 2 black II",
+        "ninja gaiden II black",
+        "ninja gaiden II black 2"
+      ],
+      "steamAppId": "3287520"
+    },
+    {
+      "file": "nioh-2.png",
+      "name": "Nioh 2",
+      "aliases": [
+        "Nioh 2 - The Complete Edition",
+        "Nioh II",
+        "Nioh II - The Complete Edition"
+      ],
+      "steamAppId": "1325200"
+    },
+    {
+      "file": "no-man-s-sky.png",
+      "name": "No Man's Sky",
+      "aliases": [],
+      "steamAppId": "275850"
+    },
+    {
+      "file": "no-rest-for-the-wicked.png",
+      "name": "No Rest for the Wicked",
+      "aliases": [
+        "No Rest for the Wicked A"
+      ],
+      "steamAppId": "1371980"
+    },
+    {
+      "file": "nobody-saves-the-world.png",
+      "name": "Nobody Saves the World",
+      "aliases": [],
+      "steamAppId": "1432050"
+    },
+    {
+      "file": "norland.png",
+      "name": "Norland",
+      "aliases": [],
+      "steamAppId": "1857090"
+    },
+    {
+      "file": "northgard.png",
+      "name": "Northgard",
+      "aliases": [],
+      "steamAppId": "466560"
+    },
+    {
+      "file": "oceanhorn-2-knights-of-the-lost-realm.png",
+      "name": "Oceanhorn 2: Knights of the Lost Realm",
+      "aliases": [
+        "Oceanhorn 2",
+        "Oceanhorn II",
+        "Oceanhorn II: Knights of the Lost Realm"
+      ],
+      "steamAppId": "1622710"
+    },
+    {
+      "file": "octopath-traveler-ii.png",
+      "name": "Octopath Traveler II",
+      "aliases": [
+        "Octopath Traveler 2"
+      ],
+      "steamAppId": "1971650"
+    },
+    {
+      "file": "once-alive.png",
+      "name": "Once Alive",
+      "aliases": [],
+      "steamAppId": "2336440"
+    },
+    {
+      "file": "onimusha-warlords.png",
+      "name": "Onimusha: Warlords",
+      "aliases": [],
+      "steamAppId": "761600"
+    },
+    {
+      "file": "onimusha-way-of-the-sword.png",
+      "name": "Onimusha: Way of the Sword",
+      "aliases": [
+        "Onimusha WotS - Deluxe"
+      ],
+      "steamAppId": "2638890"
+    },
+    {
+      "file": "onimusha-way-of-the-sword-2.png",
+      "name": "Onimusha: Way of the Sword",
+      "aliases": [
+        "Onimusha WotS - Deluxe"
+      ],
+      "steamAppId": "2638890"
+    },
+    {
+      "file": "ori-and-the-blind-forest-definitive-edition.png",
+      "name": "Ori and the Blind Forest: Definitive Edition",
+      "aliases": [
+        "Ori and the Blind Forest"
+      ],
+      "steamAppId": "387290"
+    },
+    {
+      "file": "outcast-second-contact.png",
+      "name": "Outcast - Second Contact",
+      "aliases": [],
+      "steamAppId": "618970"
+    },
+    {
+      "file": "outriders.png",
+      "name": "Outriders",
+      "aliases": [],
+      "steamAppId": "680420"
+    },
+    {
+      "file": "overlord-raising-hell.png",
+      "name": "Overlord: Raising Hell",
+      "aliases": [],
+      "steamAppId": "12710"
+    },
+    {
+      "file": "pc-building-simulator.png",
+      "name": "PC Building Simulator",
+      "aliases": [],
+      "steamAppId": "621060"
+    },
+    {
+      "file": "palworld.png",
+      "name": "Palworld",
+      "aliases": [],
+      "steamAppId": "1623730"
+    },
+    {
+      "file": "party-hard.png",
+      "name": "Party Hard",
+      "aliases": [],
+      "steamAppId": "356570"
+    },
+    {
+      "file": "party-hard-2.png",
+      "name": "Party Hard 2",
+      "aliases": [
+        "Party Hard II"
+      ],
+      "steamAppId": "572430"
+    },
+    {
+      "file": "path-of-exile-2.png",
+      "name": "Path of Exile 2",
+      "aliases": [
+        "Path of Exile 2 A",
+        "Path of Exile II",
+        "Path of Exile II A",
+        "poe 2",
+        "PoE II"
+      ],
+      "steamAppId": "2694490"
+    },
+    {
+      "file": "path-of-exile-2-2.png",
+      "name": "Path of Exile 2",
+      "aliases": [
+        "Path of Exile 2 A",
+        "Path of Exile II",
+        "Path of Exile II A",
+        "poe 2",
+        "PoE II"
+      ],
+      "steamAppId": "2694490"
+    },
+    {
+      "file": "path-of-exile-2-3.png",
+      "name": "Path of Exile 2",
+      "aliases": [
+        "Path of Exile 2 A",
+        "Path of Exile II",
+        "Path of Exile II A",
+        "poe 2",
+        "PoE II"
+      ],
+      "steamAppId": "2694490"
+    },
+    {
+      "file": "peak.png",
+      "name": "PEAK",
+      "aliases": [],
+      "steamAppId": "3527290"
+    },
+    {
+      "file": "persona-4-golden.png",
+      "name": "Persona 4 Golden",
+      "aliases": [
+        "Persona IV Golden"
+      ],
+      "steamAppId": "1113000"
+    },
+    {
+      "file": "peter-jackson-s-king-kong-the-official-game-of-the-movie.png",
+      "name": "Peter Jackson's King Kong: The Official Game of the Movie",
+      "aliases": [
+        "King Kong"
+      ]
+    },
+    {
+      "file": "phantom-blade-zero.png",
+      "name": "Phantom Blade Zero",
+      "aliases": [],
+      "steamAppId": "4115450"
+    },
+    {
+      "file": "pirates-of-the-caribbean.png",
+      "name": "Pirates of the Caribbean",
+      "aliases": []
+    },
+    {
+      "file": "true-crime-new-york-city.png",
+      "name": "True Crime: New York City",
+      "aliases": [
+        "Play True Crime® New York City",
+        "True Crime NYC"
+      ]
+    },
+    {
+      "file": "potentia.png",
+      "name": "Potentia",
+      "aliases": [],
+      "steamAppId": "606980"
+    },
+    {
+      "file": "prey-2017.png",
+      "name": "Prey (2017)",
+      "aliases": [
+        "Prey"
+      ],
+      "steamAppId": "480490"
+    },
+    {
+      "file": "project-hospital.png",
+      "name": "Project Hospital",
+      "aliases": [],
+      "steamAppId": "868360"
+    },
+    {
+      "file": "project-zomboid.png",
+      "name": "Project Zomboid",
+      "aliases": [],
+      "steamAppId": "108600"
+    },
+    {
+      "file": "prototype.png",
+      "name": "Prototype",
+      "aliases": [
+        "Prototype 1",
+        "Prototype I"
+      ],
+      "steamAppId": "10150"
+    },
+    {
+      "file": "prototype-2.png",
+      "name": "Prototype 2",
+      "aliases": [
+        "Prototype II"
+      ],
+      "steamAppId": "115320"
+    },
+    {
+      "file": "pummel-party.png",
+      "name": "Pummel Party",
+      "aliases": [],
+      "steamAppId": "880940"
+    },
+    {
+      "file": "pumpkin-jack.png",
+      "name": "Pumpkin Jack",
+      "aliases": [],
+      "steamAppId": "1186640"
+    },
+    {
+      "file": "punch-club.png",
+      "name": "Punch Club",
+      "aliases": [],
+      "steamAppId": "394310"
+    },
+    {
+      "file": "punch-club-2-fast-forward.png",
+      "name": "Punch Club 2: Fast Forward",
+      "aliases": [
+        "Punch Club 2",
+        "Punch Club II",
+        "Punch Club II: Fast Forward"
+      ],
+      "steamAppId": "1161590"
+    },
+    {
+      "file": "pure.png",
+      "name": "Pure",
+      "aliases": []
+    },
+    {
+      "file": "quantum-break.png",
+      "name": "Quantum Break",
+      "aliases": [],
+      "steamAppId": "474960"
+    },
+    {
+      "file": "red-dead-redemption.png",
+      "name": "Red Dead Redemption",
+      "aliases": [
+        "RDR 1",
+        "RDR 1A",
+        "RDR I",
+        "Red Dead Redemption A"
+      ],
+      "steamAppId": "2668510"
+    },
+    {
+      "file": "red-dead-redemption-2.png",
+      "name": "Red Dead Redemption",
+      "aliases": [
+        "RDR 1",
+        "RDR 1A",
+        "RDR I",
+        "Red Dead Redemption A"
+      ],
+      "steamAppId": "2668510"
+    },
+    {
+      "file": "red-dead-redemption-3.png",
+      "name": "Red Dead Redemption",
+      "aliases": [
+        "RDR 1",
+        "RDR 1A",
+        "RDR I",
+        "Red Dead Redemption A"
+      ],
+      "steamAppId": "2668510"
+    },
+    {
+      "file": "red-dead-redemption-2-2.png",
+      "name": "Red Dead Redemption 2",
+      "aliases": [
+        "RDR 2",
+        "RDR 2 N",
+        "RDR II",
+        "RDR II N",
+        "Red Dead Redemption II"
+      ],
+      "steamAppId": "1174180"
+    },
+    {
+      "file": "red-dead-redemption-2-3.png",
+      "name": "Red Dead Redemption 2",
+      "aliases": [
+        "RDR 2",
+        "RDR 2 N",
+        "RDR II",
+        "RDR II N",
+        "Red Dead Redemption II"
+      ],
+      "steamAppId": "1174180"
+    },
+    {
+      "file": "red-dead-redemption-2-4.png",
+      "name": "Red Dead Redemption 2",
+      "aliases": [
+        "RDR 2",
+        "RDR 2 N",
+        "RDR II",
+        "RDR II N",
+        "Red Dead Redemption II"
+      ],
+      "steamAppId": "1174180"
+    },
+    {
+      "file": "raft.png",
+      "name": "Raft",
+      "aliases": [],
+      "steamAppId": "648800"
+    },
+    {
+      "file": "rage.png",
+      "name": "RAGE",
+      "aliases": [],
+      "steamAppId": "9200"
+    },
+    {
+      "file": "tom-clancy-s-rainbow-six-vegas-2.png",
+      "name": "Tom Clancy's Rainbow Six Vegas 2",
+      "aliases": [
+        "Rainbow Six Vegas 2",
+        "Rainbow Six Vegas II",
+        "Tom Clancy's Rainbow Six Vegas II"
+      ],
+      "steamAppId": "15120"
+    },
+    {
+      "file": "ratchet-and-clank-rift-apart.png",
+      "name": "Ratchet & Clank: Rift Apart",
+      "aliases": [
+        "Ratchet and Clank Rift Apart"
+      ],
+      "steamAppId": "1895880"
+    },
+    {
+      "file": "ready-or-not.png",
+      "name": "Ready or Not",
+      "aliases": [],
+      "steamAppId": "1144200"
+    },
+    {
+      "file": "red-faction-armageddon.png",
+      "name": "Red Faction: Armageddon",
+      "aliases": [],
+      "steamAppId": "55110"
+    },
+    {
+      "file": "red-orchestra-2-heroes-of-stalingrad.png",
+      "name": "Red Orchestra 2: Heroes of Stalingrad",
+      "aliases": [
+        "Red Orchestra II Heroes of Stalingrad"
+      ],
+      "steamAppId": "35450"
+    },
+    {
+      "file": "redout-2.png",
+      "name": "Redout 2",
+      "aliases": [
+        "Redout II"
+      ],
+      "steamAppId": "1799930"
+    },
+    {
+      "file": "rematch.png",
+      "name": "REMATCH",
+      "aliases": [],
+      "steamAppId": "2138720"
+    },
+    {
+      "file": "remember-me.png",
+      "name": "Remember Me",
+      "aliases": [],
+      "steamAppId": "228300"
+    },
+    {
+      "file": "remnant-from-the-ashes.png",
+      "name": "Remnant: From the Ashes",
+      "aliases": [
+        "Remnant"
+      ],
+      "steamAppId": "617290"
+    },
+    {
+      "file": "remnant-ii.png",
+      "name": "Remnant II",
+      "aliases": [
+        "remnant 2"
+      ],
+      "steamAppId": "1282100"
+    },
+    {
+      "file": "replaced.png",
+      "name": "REPLACED",
+      "aliases": [],
+      "steamAppId": "1663850"
+    },
+    {
+      "file": "resonance-a-plague-tale-legacy.png",
+      "name": "Resonance: A Plague Tale Legacy",
+      "aliases": [],
+      "steamAppId": "2713000"
+    },
+    {
+      "file": "retrowave.png",
+      "name": "Retrowave",
+      "aliases": [],
+      "steamAppId": "1239690"
+    },
+    {
+      "file": "rise-of-nations-extended-edition.png",
+      "name": "Rise of Nations: Extended Edition",
+      "aliases": [],
+      "steamAppId": "287450"
+    },
+    {
+      "file": "rise-of-the-argonauts.png",
+      "name": "Rise of the Argonauts",
+      "aliases": []
+    },
+    {
+      "file": "risen.png",
+      "name": "Risen",
+      "aliases": [
+        "Risen 1",
+        "Risen I"
+      ],
+      "steamAppId": "40300"
+    },
+    {
+      "file": "risen-2-dark-waters.png",
+      "name": "Risen 2: Dark Waters",
+      "aliases": [
+        "Risen 2",
+        "Risen II",
+        "Risen II: Dark Waters"
+      ],
+      "steamAppId": "40390"
+    },
+    {
+      "file": "robocop-rogue-city.png",
+      "name": "RoboCop: Rogue City",
+      "aliases": [
+        "Robocop"
+      ],
+      "steamAppId": "1681430"
+    },
+    {
+      "file": "royal-quest.png",
+      "name": "Royal Quest",
+      "aliases": [
+        "Royal Quest Online"
+      ],
+      "steamAppId": "2962300"
+    },
+    {
+      "file": "s-t-a-l-k-e-r-2-heart-of-chornobyl.png",
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "aliases": [
+        "S.T.A.L.K.E.R. II Heart of Chornobyl",
+        "Stalker 2",
+        "Stalker II"
+      ],
+      "steamAppId": "1643320"
+    },
+    {
+      "file": "sanabi.png",
+      "name": "SANABI",
+      "aliases": [],
+      "steamAppId": "1562700"
+    },
+    {
+      "file": "sifu.png",
+      "name": "Sifu",
+      "aliases": [],
+      "steamAppId": "2138710"
+    },
+    {
+      "file": "football-life-2026.png",
+      "name": "Football Life 2026",
+      "aliases": [
+        "SP Football Life 2026",
+        "SP Football LIfe 2026 (1)",
+        "SP Football LIfe 2026 (2)",
+        "SP Football LIfe 2026 (3)",
+        "SP Football LIfe 2026 (4)"
+      ]
+    },
+    {
+      "file": "football-life-2026-2.png",
+      "name": "Football Life 2026",
+      "aliases": [
+        "SP Football Life 2026",
+        "SP Football LIfe 2026 (1)",
+        "SP Football LIfe 2026 (2)",
+        "SP Football LIfe 2026 (3)",
+        "SP Football LIfe 2026 (4)"
+      ]
+    },
+    {
+      "file": "football-life-2026-3.png",
+      "name": "Football Life 2026",
+      "aliases": [
+        "SP Football Life 2026",
+        "SP Football LIfe 2026 (1)",
+        "SP Football LIfe 2026 (2)",
+        "SP Football LIfe 2026 (3)",
+        "SP Football LIfe 2026 (4)"
+      ]
+    },
+    {
+      "file": "football-life-2026-4.png",
+      "name": "Football Life 2026",
+      "aliases": [
+        "SP Football Life 2026",
+        "SP Football LIfe 2026 (1)",
+        "SP Football LIfe 2026 (2)",
+        "SP Football LIfe 2026 (3)",
+        "SP Football LIfe 2026 (4)"
+      ]
+    },
+    {
+      "file": "football-life-2027.png",
+      "name": "Football Life 2027",
+      "aliases": [
+        "SP Football Life 2027"
+      ]
+    },
+    {
+      "file": "star-wars-jedi-fallen-order.png",
+      "name": "Star Wars Jedi: Fallen Order",
+      "aliases": [],
+      "steamAppId": "1172380"
+    },
+    {
+      "file": "star-wars-jedi-survivor.png",
+      "name": "Star Wars Jedi: Survivor",
+      "aliases": [],
+      "steamAppId": "1774580"
+    },
+    {
+      "file": "sthell.png",
+      "name": "STHELL",
+      "aliases": [],
+      "steamAppId": "1604280"
+    },
+    {
+      "file": "star-wars-the-old-republic.png",
+      "name": "Star Wars: The Old Republic",
+      "aliases": [
+        "SWTOR"
+      ],
+      "steamAppId": "1286830"
+    },
+    {
+      "file": "sacred-2-gold.png",
+      "name": "Sacred 2 Gold",
+      "aliases": [
+        "Sacred 2",
+        "Sacred 2 - Gold Edition",
+        "Sacred II",
+        "Sacred II - Gold Edition",
+        "Sacred II Gold"
+      ],
+      "steamAppId": "225640"
+    },
+    {
+      "file": "saints-row-2.png",
+      "name": "Saints Row 2",
+      "aliases": [
+        "Saints Row II"
+      ],
+      "steamAppId": "9480"
+    },
+    {
+      "file": "saints-row-iv.png",
+      "name": "Saints Row IV",
+      "aliases": [
+        "Saints Row 4",
+        "Saints Row 4: Re-Elected",
+        "Saints Row IV: Re-Elected"
+      ],
+      "steamAppId": "206420"
+    },
+    {
+      "file": "saints-row-the-third.png",
+      "name": "Saints Row: The Third",
+      "aliases": [
+        "Saints Row: The Third Remastered"
+      ],
+      "steamAppId": "55230"
+    },
+    {
+      "file": "samson.png",
+      "name": "Samson",
+      "aliases": [],
+      "steamAppId": "3634520"
+    },
+    {
+      "file": "sands-of-aura.png",
+      "name": "Sands of Aura",
+      "aliases": [
+        "Sands of the Aura"
+      ],
+      "steamAppId": "1119840"
+    },
+    {
+      "file": "scarface-the-world-is-yours.png",
+      "name": "Scarface: The World Is Yours",
+      "aliases": [
+        "Scarface The World Is Yours B",
+        "Scarface World Is Yours"
+      ]
+    },
+    {
+      "file": "scarface-the-world-is-yours-2.png",
+      "name": "Scarface: The World Is Yours",
+      "aliases": [
+        "Scarface The World Is Yours B",
+        "Scarface World Is Yours"
+      ]
+    },
+    {
+      "file": "schedule-i.png",
+      "name": "Schedule I",
+      "aliases": [
+        "Schedule",
+        "Schedule 1"
+      ],
+      "steamAppId": "3164500"
+    },
+    {
+      "file": "schedule-i-2.png",
+      "name": "Schedule I",
+      "aliases": [
+        "Schedule",
+        "Schedule 1"
+      ],
+      "steamAppId": "3164500"
+    },
+    {
+      "file": "scourge-outbreak.png",
+      "name": "Scourge: Outbreak",
+      "aliases": [],
+      "steamAppId": "227560"
+    },
+    {
+      "file": "seafarer-the-ship-sim.png",
+      "name": "Seafarer: The Ship Sim",
+      "aliases": [],
+      "steamAppId": "2582140"
+    },
+    {
+      "file": "senran-kagura-estival-versus.png",
+      "name": "Senran Kagura Estival Versus",
+      "aliases": [],
+      "steamAppId": "502800"
+    },
+    {
+      "file": "senua-s-saga-hellblade-ii.png",
+      "name": "Senua's Saga: Hellblade II",
+      "aliases": [
+        "Hellblade 2",
+        "Hellblade II",
+        "Senua's Saga: Hellblade 2"
+      ],
+      "steamAppId": "2461850"
+    },
+    {
+      "file": "serious-sam-hd-the-second-encounter.png",
+      "name": "Serious Sam HD: The Second Encounter",
+      "aliases": [],
+      "steamAppId": "41014"
+    },
+    {
+      "file": "settlement-survival.png",
+      "name": "Settlement Survival",
+      "aliases": [],
+      "steamAppId": "1509510"
+    },
+    {
+      "file": "shadow-warrior-2013.png",
+      "name": "Shadow Warrior (2013)",
+      "aliases": [
+        "Shadow Warrior"
+      ],
+      "steamAppId": "233130"
+    },
+    {
+      "file": "shadow-of-the-tomb-raider.png",
+      "name": "Shadow of the Tomb Raider",
+      "aliases": [
+        "Shadow of the Tomb Raider: Definitive Edition"
+      ],
+      "steamAppId": "750920"
+    },
+    {
+      "file": "shattered-tale-of-the-forgotten-king.png",
+      "name": "Shattered - Tale of the Forgotten King",
+      "aliases": []
+    },
+    {
+      "file": "shaun-white-snowboarding.png",
+      "name": "Shaun White Snowboarding",
+      "aliases": []
+    },
+    {
+      "file": "silent-hill-homecoming.png",
+      "name": "Silent Hill: Homecoming",
+      "aliases": [],
+      "steamAppId": "19000"
+    },
+    {
+      "file": "singularity.png",
+      "name": "Singularity",
+      "aliases": [],
+      "steamAppId": "42670"
+    },
+    {
+      "file": "skul-the-hero-slayer.png",
+      "name": "Skul: The Hero Slayer",
+      "aliases": [],
+      "steamAppId": "1147560"
+    },
+    {
+      "file": "the-elder-scrolls-v-skyrim-special-edition.png",
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "aliases": [
+        "Elder Scrolls V: Skyrim Special Edition",
+        "Skyrim",
+        "Skyrim Special Edition",
+        "The Elder Scrolls 5 Skyrim Special Edition",
+        "The Elder Scrolls 5: Skyrim",
+        "The Elder Scrolls V: Skyrim"
+      ],
+      "steamAppId": "489830"
+    },
+    {
+      "file": "slay-the-spire.png",
+      "name": "Slay the Spire",
+      "aliases": [],
+      "steamAppId": "646570"
+    },
+    {
+      "file": "sleeping-dogs.png",
+      "name": "Sleeping Dogs",
+      "aliases": [
+        "Sleeping Dogs: Definitive Edition"
+      ],
+      "steamAppId": "202170"
+    },
+    {
+      "file": "solateria.png",
+      "name": "Solateria",
+      "aliases": [],
+      "steamAppId": "2947280"
+    },
+    {
+      "file": "sonic-racing-crossworlds.png",
+      "name": "Sonic Racing: CrossWorlds",
+      "aliases": [
+        "Sonic Cross Worlds"
+      ],
+      "steamAppId": "2486820"
+    },
+    {
+      "file": "sonic-and-all-stars-racing-transformed.png",
+      "name": "Sonic & All-Stars Racing Transformed",
+      "aliases": [
+        "Sonic Racing Transformed"
+      ],
+      "steamAppId": "212480"
+    },
+    {
+      "file": "soulstone-survivors.png",
+      "name": "Soulstone Survivors",
+      "aliases": [],
+      "steamAppId": "2066020"
+    },
+    {
+      "file": "south-of-midnight.png",
+      "name": "South of Midnight",
+      "aliases": [],
+      "steamAppId": "1934570"
+    },
+    {
+      "file": "space-crew-legendary-edition.png",
+      "name": "Space Crew: Legendary Edition",
+      "aliases": [
+        "Space Crew"
+      ],
+      "steamAppId": "1176710"
+    },
+    {
+      "file": "space-haven.png",
+      "name": "Space Haven",
+      "aliases": [
+        "Space Heaven"
+      ],
+      "steamAppId": "979110"
+    },
+    {
+      "file": "warhammer-40-000-space-marine.png",
+      "name": "Warhammer 40,000: Space Marine",
+      "aliases": [
+        "Space Marine"
+      ],
+      "steamAppId": "55150"
+    },
+    {
+      "file": "spacebourne-2.png",
+      "name": "Spacebourne 2",
+      "aliases": [
+        "Spacebourne II"
+      ],
+      "steamAppId": "1646850"
+    },
+    {
+      "file": "spec-ops-the-line.png",
+      "name": "Spec Ops: The Line",
+      "aliases": [],
+      "steamAppId": "50300"
+    },
+    {
+      "file": "spider-man-shattered-dimensions.png",
+      "name": "Spider-Man: Shattered Dimensions",
+      "aliases": []
+    },
+    {
+      "file": "marvel-s-spider-man-remastered.png",
+      "name": "Marvel's Spider-Man Remastered",
+      "aliases": [
+        "Marvel's Spider-Man",
+        "Spider-Man Remastered"
+      ],
+      "steamAppId": "1817070"
+    },
+    {
+      "file": "marvel-s-spider-man-2.png",
+      "name": "Marvel's Spider-Man 2",
+      "aliases": [
+        "Marvel's Spider-Man II"
+      ],
+      "steamAppId": "2651280"
+    },
+    {
+      "file": "spider-man-2002.png",
+      "name": "Spider-Man (2002)",
+      "aliases": [
+        "Spider-Man",
+        "Spider-man Old",
+        "Spider-Man: The Movie"
+      ]
+    },
+    {
+      "file": "spider-man-2-2004.png",
+      "name": "Spider-Man 2 (2004)",
+      "aliases": [
+        "Spider-Man 2",
+        "Spider-man 2 old",
+        "Spider-Man 2: The Game",
+        "Spider-Man II (2004)",
+        "Spider-man II old",
+        "Spider-Man II: The Game"
+      ]
+    },
+    {
+      "file": "spider-man-web-of-shadows.png",
+      "name": "Spider-Man: Web of Shadows",
+      "aliases": []
+    },
+    {
+      "file": "spirit-of-the-north.png",
+      "name": "Spirit of the North",
+      "aliases": [],
+      "steamAppId": "1213700"
+    },
+    {
+      "file": "tom-clancy-s-splinter-cell-conviction.png",
+      "name": "Tom Clancy's Splinter Cell: Conviction",
+      "aliases": [
+        "Splinter Cell Conviction"
+      ],
+      "steamAppId": "33220"
+    },
+    {
+      "file": "split-second.png",
+      "name": "Split/Second",
+      "aliases": [
+        "Split Second  Velocity"
+      ],
+      "steamAppId": "297860"
+    },
+    {
+      "file": "s-t-a-l-k-e-r-shadow-of-chernobyl.png",
+      "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "aliases": [],
+      "steamAppId": "4500"
+    },
+    {
+      "file": "starcraft-ii.png",
+      "name": "StarCraft II",
+      "aliases": [
+        "StarCraft 2"
+      ]
+    },
+    {
+      "file": "starcraft-ii-2.png",
+      "name": "StarCraft II",
+      "aliases": [
+        "StarCraft 2"
+      ]
+    },
+    {
+      "file": "starcraft-remastered.png",
+      "name": "StarCraft: Remastered",
+      "aliases": [
+        "StarCraft",
+        "StarCraft Remastered 1",
+        "StarCraft Remastered 2",
+        "StarCraft Remastered I",
+        "StarCraft Remastered II"
+      ]
+    },
+    {
+      "file": "starcraft-remastered-2.png",
+      "name": "StarCraft: Remastered",
+      "aliases": [
+        "StarCraft",
+        "StarCraft Remastered 1",
+        "StarCraft Remastered 2",
+        "StarCraft Remastered I",
+        "StarCraft Remastered II"
+      ]
+    },
+    {
+      "file": "stardew-valley.png",
+      "name": "Stardew Valley",
+      "aliases": [],
+      "steamAppId": "413150"
+    },
+    {
+      "file": "starfield.png",
+      "name": "Starfield",
+      "aliases": [],
+      "steamAppId": "1716740"
+    },
+    {
+      "file": "steelrising.png",
+      "name": "Steelrising",
+      "aliases": [],
+      "steamAppId": "1283400"
+    },
+    {
+      "file": "stellar-blade.png",
+      "name": "Stellar Blade",
+      "aliases": [],
+      "steamAppId": "3489700"
+    },
+    {
+      "file": "stranglehold.png",
+      "name": "Stranglehold",
+      "aliases": []
+    },
+    {
+      "file": "stray.png",
+      "name": "Stray",
+      "aliases": [
+        "Stray Game"
+      ],
+      "steamAppId": "1332010"
+    },
+    {
+      "file": "stray-2.png",
+      "name": "Stray",
+      "aliases": [
+        "Stray Game"
+      ],
+      "steamAppId": "1332010"
+    },
+    {
+      "file": "strike-suit-zero.png",
+      "name": "Strike Suit Zero",
+      "aliases": [],
+      "steamAppId": "288370"
+    },
+    {
+      "file": "stronghold-crusader-2.png",
+      "name": "Stronghold Crusader 2",
+      "aliases": [
+        "Stronghold Crusader II"
+      ],
+      "steamAppId": "232890"
+    },
+    {
+      "file": "stronghold-crusader-definitive-edition.png",
+      "name": "Stronghold Crusader: Definitive Edition",
+      "aliases": [
+        "Stronghold Crusader Definitive"
+      ],
+      "steamAppId": "3024040"
+    },
+    {
+      "file": "stronghold-crusader-definitive-edition-2.png",
+      "name": "Stronghold Crusader: Definitive Edition",
+      "aliases": [
+        "Stronghold Crusader Definitive"
+      ],
+      "steamAppId": "3024040"
+    },
+    {
+      "file": "stupid-never-dies.png",
+      "name": "Stupid Never Dies",
+      "aliases": [
+        "Stupid Never Dies Glorious Idiot Edition"
+      ],
+      "steamAppId": "3486530"
+    },
+    {
+      "file": "subnautica.png",
+      "name": "Subnautica",
+      "aliases": [],
+      "steamAppId": "264710"
+    },
+    {
+      "file": "subnautica-2.png",
+      "name": "Subnautica 2",
+      "aliases": [
+        "Subnautica II"
+      ],
+      "steamAppId": "1962700"
+    },
+    {
+      "file": "subnautica-2-2.png",
+      "name": "Subnautica 2",
+      "aliases": [
+        "Subnautica II"
+      ],
+      "steamAppId": "1962700"
+    },
+    {
+      "file": "subnautica-below-zero.png",
+      "name": "Subnautica: Below Zero",
+      "aliases": [],
+      "steamAppId": "848450"
+    },
+    {
+      "file": "superliminal.png",
+      "name": "Superliminal",
+      "aliases": [],
+      "steamAppId": "1049410"
+    },
+    {
+      "file": "sword-and-fairy-7.png",
+      "name": "Sword and Fairy 7",
+      "aliases": [
+        "Sword and Fairy VII"
+      ],
+      "steamAppId": "1543030"
+    },
+    {
+      "file": "sworn.png",
+      "name": "Sworn",
+      "aliases": [],
+      "steamAppId": "1763250"
+    },
+    {
+      "file": "syndicate-2012.png",
+      "name": "Syndicate (2012)",
+      "aliases": [
+        "Syndicate"
+      ]
+    },
+    {
+      "file": "teenage-mutant-ninja-turtles-shredder-s-revenge.png",
+      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "aliases": [
+        "TMNT",
+        "TMNT Shredder's Revenge"
+      ],
+      "steamAppId": "1361510"
+    },
+    {
+      "file": "teenage-mutant-ninja-turtles-splintered-fate.png",
+      "name": "Teenage Mutant Ninja Turtles: Splintered Fate",
+      "aliases": [
+        "TMNT - Splintered Fate"
+      ],
+      "steamAppId": "2996040"
+    },
+    {
+      "file": "tails-of-iron-2-whiskers-of-winter.png",
+      "name": "Tails of Iron 2: Whiskers of Winter",
+      "aliases": [
+        "Tails of Iron 2",
+        "Tails of Iron II",
+        "Tails of Iron II: Whiskers of Winter"
+      ],
+      "steamAppId": "2473480"
+    },
+    {
+      "file": "tainted-grail-the-fall-of-avalon.png",
+      "name": "Tainted Grail: The Fall of Avalon",
+      "aliases": [],
+      "steamAppId": "1466060"
+    },
+    {
+      "file": "tempest-rising.png",
+      "name": "Tempest Rising",
+      "aliases": [],
+      "steamAppId": "1486920"
+    },
+    {
+      "file": "terminator-2d-no-fate.png",
+      "name": "Terminator 2D: NO FATE",
+      "aliases": [],
+      "steamAppId": "1718460"
+    },
+    {
+      "file": "terminator-salvation.png",
+      "name": "Terminator Salvation",
+      "aliases": []
+    },
+    {
+      "file": "terraria.png",
+      "name": "Terraria",
+      "aliases": [],
+      "steamAppId": "105600"
+    },
+    {
+      "file": "test-drive-unlimited.png",
+      "name": "Test Drive Unlimited",
+      "aliases": []
+    },
+    {
+      "file": "test-drive-unlimited-2.png",
+      "name": "Test Drive Unlimited 2",
+      "aliases": [
+        "Test Drive Unlimited II"
+      ]
+    },
+    {
+      "file": "the-alters.png",
+      "name": "The Alters",
+      "aliases": [
+        "Alters"
+      ],
+      "steamAppId": "1601570"
+    },
+    {
+      "file": "the-amazing-spider-man.png",
+      "name": "The Amazing Spider-Man",
+      "aliases": [
+        "Amazing Spider-Man"
+      ]
+    },
+    {
+      "file": "the-amazing-spider-man-2.png",
+      "name": "The Amazing Spider-Man",
+      "aliases": [
+        "Amazing Spider-Man"
+      ]
+    },
+    {
+      "file": "the-amazing-spider-man-2-2.png",
+      "name": "The Amazing Spider-Man 2",
+      "aliases": [
+        "Amazing Spider-Man 2",
+        "The Amazing Spider Man II"
+      ]
+    },
+    {
+      "file": "the-amazing-spider-man-2-3.png",
+      "name": "The Amazing Spider-Man 2",
+      "aliases": [
+        "Amazing Spider-Man 2",
+        "The Amazing Spider Man II"
+      ]
+    },
+    {
+      "file": "the-ascent.png",
+      "name": "The Ascent",
+      "aliases": [
+        "Ascent"
+      ],
+      "steamAppId": "979690"
+    },
+    {
+      "file": "the-lord-of-the-rings-the-battle-for-middle-earth-ii.png",
+      "name": "The Lord of the Rings: The Battle for Middle-earth II",
+      "aliases": [
+        "Battle for Middle-earth 2",
+        "Battle for Middle-earth II",
+        "BFME 2",
+        "BFME II",
+        "Lord of the Rings: The Battle for Middle-earth II",
+        "The Battle for Middle-earth 2",
+        "The Battle for Middle-earth II",
+        "The Lord of the Rings: The Battle for Middle-earth 2"
+      ]
+    },
+    {
+      "file": "the-lord-of-the-rings-the-battle-for-middle-earth-ii-the-rise-of-the-witch-king.png",
+      "name": "The Lord of the Rings: The Battle for Middle-earth II - The Rise of the Witch-king",
+      "aliases": [
+        "BFME 2 ROTWK",
+        "BFME II ROTWK",
+        "Lord of the Rings: The Battle for Middle-earth II - The Rise of the Witch-king",
+        "Rise of the Witch King",
+        "The Battle for Middle-earth 2 The Rise of the Witch King",
+        "The Battle for Middle-earth II The Rise of the Witch King",
+        "The Lord of the Rings: The Battle for Middle-earth 2 - The Rise of the Witch-king"
+      ]
+    },
+    {
+      "file": "the-blood-of-dawnwalker.png",
+      "name": "The Blood of Dawnwalker",
+      "aliases": [
+        "Blood of Dawnwalker",
+        "the blood of dawnwalker eclipse edition"
+      ],
+      "steamAppId": "3751260"
+    },
+    {
+      "file": "the-blood-of-dawnwalker-2.png",
+      "name": "The Blood of Dawnwalker",
+      "aliases": [
+        "Blood of Dawnwalker",
+        "the blood of dawnwalker eclipse edition"
+      ],
+      "steamAppId": "3751260"
+    },
+    {
+      "file": "the-chronicles-of-narnia-prince-caspian.png",
+      "name": "The Chronicles of Narnia: Prince Caspian",
+      "aliases": [
+        "Chronicles of Narnia: Prince Caspian"
+      ]
+    },
+    {
+      "file": "the-chronicles-of-riddick-assault-on-dark-athena.png",
+      "name": "The Chronicles of Riddick: Assault on Dark Athena",
+      "aliases": [
+        "Chronicles of Riddick: Assault on Dark Athena"
+      ]
+    },
+    {
+      "file": "the-chronicles-of-riddick-escape-from-butcher-bay.png",
+      "name": "The Chronicles of Riddick: Escape from Butcher Bay",
+      "aliases": [
+        "Chronicles of Riddick: Escape from Butcher Bay"
+      ]
+    },
+    {
+      "file": "the-darkness-ii.png",
+      "name": "The Darkness II",
+      "aliases": [
+        "Darkness II",
+        "The Darkness 2"
+      ],
+      "steamAppId": "67370"
+    },
+    {
+      "file": "the-elder-scrolls-iv-oblivion-remastered.png",
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "aliases": [
+        "Elder Scrolls IV: Oblivion Remastered",
+        "Oblivion Remastered",
+        "The Elder Scrolls 4 Oblivion Remastered",
+        "the elder scrolls ıv oblivion remastered deluxe"
+      ],
+      "steamAppId": "2623190"
+    },
+    {
+      "file": "the-elder-scrolls-iv-oblivion-remastered-2.png",
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "aliases": [
+        "Elder Scrolls IV: Oblivion Remastered",
+        "Oblivion Remastered",
+        "The Elder Scrolls 4 Oblivion Remastered",
+        "the elder scrolls ıv oblivion remastered deluxe"
+      ],
+      "steamAppId": "2623190"
+    },
+    {
+      "file": "the-finals.png",
+      "name": "THE FINALS",
+      "aliases": [
+        "FINALS"
+      ],
+      "steamAppId": "2073850"
+    },
+    {
+      "file": "the-first-berserker-khazan.png",
+      "name": "The First Berserker: Khazan",
+      "aliases": [
+        "First Berserker: Khazan",
+        "the first berserker khazan deluxe"
+      ],
+      "steamAppId": "2680010"
+    },
+    {
+      "file": "the-forest.png",
+      "name": "The Forest",
+      "aliases": [
+        "Forest"
+      ],
+      "steamAppId": "242760"
+    },
+    {
+      "file": "the-godfather.png",
+      "name": "The Godfather",
+      "aliases": [
+        "Godfather",
+        "The Godfather 1",
+        "The Godfather I"
+      ]
+    },
+    {
+      "file": "the-godfather-ii.png",
+      "name": "The Godfather II",
+      "aliases": [
+        "Godfather II",
+        "The Godfather 2"
+      ]
+    },
+    {
+      "file": "the-incredible-hulk.png",
+      "name": "The Incredible Hulk",
+      "aliases": [
+        "Incredible Hulk"
+      ]
+    },
+    {
+      "file": "the-incredibles.png",
+      "name": "The Incredibles",
+      "aliases": [
+        "Incredibles"
+      ]
+    },
+    {
+      "file": "the-karate-kid-street-rumble.png",
+      "name": "The Karate Kid: Street Rumble",
+      "aliases": [
+        "Karate Kid: Street Rumble"
+      ],
+      "steamAppId": "2549780"
+    },
+    {
+      "file": "the-lord-of-the-rings-conquest.png",
+      "name": "The Lord of the Rings: Conquest",
+      "aliases": [
+        "Lord of the Rings: Conquest"
+      ]
+    },
+    {
+      "file": "the-matrix-path-of-neo.png",
+      "name": "The Matrix: Path of Neo",
+      "aliases": [
+        "Matrix: Path of Neo"
+      ]
+    },
+    {
+      "file": "the-outer-worlds-spacer-s-choice-edition.png",
+      "name": "The Outer Worlds: Spacer's Choice Edition",
+      "aliases": [
+        "Outer Worlds: Spacer's Choice Edition",
+        "The Outer Worlds"
+      ],
+      "steamAppId": "1920490"
+    },
+    {
+      "file": "the-park.png",
+      "name": "The Park",
+      "aliases": [
+        "Park"
+      ],
+      "steamAppId": "402020"
+    },
+    {
+      "file": "the-precinct.png",
+      "name": "The Precinct",
+      "aliases": [
+        "Precinct"
+      ],
+      "steamAppId": "490110"
+    },
+    {
+      "file": "the-punisher.png",
+      "name": "The Punisher",
+      "aliases": [
+        "Punisher"
+      ]
+    },
+    {
+      "file": "the-quarry.png",
+      "name": "The Quarry",
+      "aliases": [
+        "Quarry"
+      ],
+      "steamAppId": "1577120"
+    },
+    {
+      "file": "the-saboteur.png",
+      "name": "The Saboteur",
+      "aliases": [
+        "Saboteur"
+      ],
+      "steamAppId": "24880"
+    },
+    {
+      "file": "the-settlers-new-allies.png",
+      "name": "The Settlers: New Allies",
+      "aliases": [
+        "Settlers: New Allies",
+        "The Settlers"
+      ],
+      "steamAppId": "2750080"
+    },
+    {
+      "file": "the-sinking-city.png",
+      "name": "The Sinking City",
+      "aliases": [
+        "Sinking City",
+        "The Sinking City Remastered"
+      ],
+      "steamAppId": "750130"
+    },
+    {
+      "file": "the-slater.png",
+      "name": "The Slater",
+      "aliases": [
+        "Slater"
+      ],
+      "steamAppId": "881690"
+    },
+    {
+      "file": "the-stanley-parable-ultra-deluxe.png",
+      "name": "The Stanley Parable: Ultra Deluxe",
+      "aliases": [
+        "Stanley Parable: Ultra Deluxe"
+      ],
+      "steamAppId": "1703340"
+    },
+    {
+      "file": "the-tenants.png",
+      "name": "The Tenants",
+      "aliases": [
+        "Tenants"
+      ],
+      "steamAppId": "1009560"
+    },
+    {
+      "file": "the-thing-remastered.png",
+      "name": "The Thing: Remastered",
+      "aliases": [
+        "Thing: Remastered"
+      ],
+      "steamAppId": "2958970"
+    },
+    {
+      "file": "the-witcher-enhanced-edition.png",
+      "name": "The Witcher: Enhanced Edition",
+      "aliases": [
+        "The Witcher",
+        "Witcher",
+        "Witcher: Enhanced Edition"
+      ],
+      "steamAppId": "20900"
+    },
+    {
+      "file": "the-witcher-enhanced-edition-2.png",
+      "name": "The Witcher: Enhanced Edition",
+      "aliases": [
+        "The Witcher",
+        "Witcher",
+        "Witcher: Enhanced Edition"
+      ],
+      "steamAppId": "20900"
+    },
+    {
+      "file": "the-witcher-2-assassins-of-kings.png",
+      "name": "The Witcher 2: Assassins of Kings",
+      "aliases": [
+        "The Witcher 2",
+        "The Witcher 2: Assassins of Kings Enhanced Edition",
+        "The Witcher II",
+        "The Witcher II: Assassins of Kings",
+        "The Witcher II: Assassins of Kings Enhanced Edition",
+        "Witcher 2: Assassins of Kings"
+      ],
+      "steamAppId": "20920"
+    },
+    {
+      "file": "the-witcher-3-wild-hunt.png",
+      "name": "The Witcher 3: Wild Hunt",
+      "aliases": [
+        "The Witcher 3",
+        "The Witcher III",
+        "The Witcher III: Wild Hunt",
+        "Witcher 3: Wild Hunt"
+      ],
+      "steamAppId": "292030"
+    },
+    {
+      "file": "thief-simulator.png",
+      "name": "Thief Simulator",
+      "aliases": [],
+      "steamAppId": "704850"
+    },
+    {
+      "file": "this-land-is-my-land.png",
+      "name": "This Land Is My Land",
+      "aliases": [
+        "This is my Land"
+      ],
+      "steamAppId": "1069640"
+    },
+    {
+      "file": "throne-and-liberty.png",
+      "name": "Throne and Liberty",
+      "aliases": [],
+      "steamAppId": "2429640"
+    },
+    {
+      "file": "timeshift.png",
+      "name": "TimeShift",
+      "aliases": [],
+      "steamAppId": "10130"
+    },
+    {
+      "file": "titan-quest-anniversary-edition.png",
+      "name": "Titan Quest Anniversary Edition",
+      "aliases": [
+        "Titan Quest"
+      ],
+      "steamAppId": "475150"
+    },
+    {
+      "file": "titan-quest-ii.png",
+      "name": "Titan Quest II",
+      "aliases": [
+        "Titan Quest 2"
+      ],
+      "steamAppId": "1154030"
+    },
+    {
+      "file": "titanfall-2.png",
+      "name": "Titanfall 2",
+      "aliases": [
+        "Titanfall II"
+      ],
+      "steamAppId": "1237970"
+    },
+    {
+      "file": "to-the-moon.png",
+      "name": "To the Moon",
+      "aliases": [],
+      "steamAppId": "206440"
+    },
+    {
+      "file": "tom-clancy-s-ghost-recon-breakpoint.png",
+      "name": "Tom Clancy's Ghost Recon Breakpoint",
+      "aliases": [],
+      "steamAppId": "2231380"
+    },
+    {
+      "file": "tom-clancy-s-ghost-recon-advanced-warfighter-2.png",
+      "name": "Tom Clancy's Ghost Recon Advanced Warfighter 2",
+      "aliases": [
+        "GRAW 2",
+        "GRAW II",
+        "Tom Clancy's Ghost Recon Advanced Warfighter II"
+      ]
+    },
+    {
+      "file": "tom-clancy-s-h-a-w-x.png",
+      "name": "Tom Clancy's H.A.W.X",
+      "aliases": [
+        "HAWX"
+      ]
+    },
+    {
+      "file": "torchlight.png",
+      "name": "Torchlight",
+      "aliases": [],
+      "steamAppId": "41500"
+    },
+    {
+      "file": "torchlight-ii.png",
+      "name": "Torchlight II",
+      "aliases": [
+        "Torchlight 2"
+      ],
+      "steamAppId": "200710"
+    },
+    {
+      "file": "total-war-warhammer-iii.png",
+      "name": "Total War: WARHAMMER III",
+      "aliases": [
+        "Total War WARHAMMER 3"
+      ],
+      "steamAppId": "1142710"
+    },
+    {
+      "file": "trackmania-2-stadium.png",
+      "name": "TrackMania 2 Stadium",
+      "aliases": [
+        "Track Mania Stadium 2",
+        "Track Mania Stadium II",
+        "TrackMania II Stadium",
+        "TrackMania² Stadium"
+      ],
+      "steamAppId": "232910"
+    },
+    {
+      "file": "trackmania-nations-forever.png",
+      "name": "TrackMania Nations Forever",
+      "aliases": [],
+      "steamAppId": "11020"
+    },
+    {
+      "file": "transformers-fall-of-cybertron.png",
+      "name": "Transformers: Fall of Cybertron",
+      "aliases": []
+    },
+    {
+      "file": "tribes-of-midgard.png",
+      "name": "Tribes of Midgard",
+      "aliases": [],
+      "steamAppId": "858820"
+    },
+    {
+      "file": "turmoil.png",
+      "name": "Turmoil",
+      "aliases": [],
+      "steamAppId": "361280"
+    },
+    {
+      "file": "two-point-hospital.png",
+      "name": "Two Point Hospital",
+      "aliases": [],
+      "steamAppId": "535930"
+    },
+    {
+      "file": "two-worlds-ii.png",
+      "name": "Two Worlds II",
+      "aliases": [
+        "Two Worlds 2",
+        "Two Worlds 2 HD",
+        "Two Worlds II HD"
+      ],
+      "steamAppId": "7520"
+    },
+    {
+      "file": "undertale.png",
+      "name": "Undertale",
+      "aliases": [],
+      "steamAppId": "391540"
+    },
+    {
+      "file": "v-rising.png",
+      "name": "V Rising",
+      "aliases": [],
+      "steamAppId": "1604030"
+    },
+    {
+      "file": "valheim.png",
+      "name": "Valheim",
+      "aliases": [],
+      "steamAppId": "892970"
+    },
+    {
+      "file": "valorant.png",
+      "name": "VALORANT",
+      "aliases": []
+    },
+    {
+      "file": "vampire-survivors.png",
+      "name": "Vampire Survivors",
+      "aliases": [],
+      "steamAppId": "1794680"
+    },
+    {
+      "file": "vampire-the-masquerade-bloodlines.png",
+      "name": "Vampire: The Masquerade - Bloodlines",
+      "aliases": [],
+      "steamAppId": "2600"
+    },
+    {
+      "file": "vampire-the-masquerade-bloodlines-2.png",
+      "name": "Vampire: The Masquerade - Bloodlines 2",
+      "aliases": [
+        "Vampire The Masquerade - Bloodlines II"
+      ],
+      "steamAppId": "532790"
+    },
+    {
+      "file": "vampyr.png",
+      "name": "Vampyr",
+      "aliases": [],
+      "steamAppId": "427290"
+    },
+    {
+      "file": "venetica.png",
+      "name": "Venetica",
+      "aliases": [],
+      "steamAppId": "338140"
+    },
+    {
+      "file": "victor-vran.png",
+      "name": "Victor Vran",
+      "aliases": [
+        "Victor Vran Overkill Edition"
+      ],
+      "steamAppId": "345180"
+    },
+    {
+      "file": "warriors-orochi-3.png",
+      "name": "Warriors Orochi 3",
+      "aliases": [
+        "Warriors Orochi 3 Ultimate",
+        "WARRIORS OROCHI III",
+        "Warriors Orochi III Ultimate"
+      ],
+      "steamAppId": "1879330"
+    },
+    {
+      "file": "wanted-weapons-of-fate.png",
+      "name": "Wanted: Weapons of Fate",
+      "aliases": []
+    },
+    {
+      "file": "warcraft-iii-the-frozen-throne.png",
+      "name": "Warcraft III: The Frozen Throne",
+      "aliases": [
+        "Warcraft 3 Frozen Throne",
+        "Warcraft 3: The Frozen Throne",
+        "Warcraft III Frozen Throne"
+      ]
+    },
+    {
+      "file": "warcraft-iii-reforged.png",
+      "name": "Warcraft III: Reforged",
+      "aliases": [
+        "Warcraft 3 Reforged A",
+        "Warcraft 3 Reforged B",
+        "Warcraft 3: Reforged",
+        "Warcraft III Reforged A",
+        "Warcraft III Reforged B"
+      ]
+    },
+    {
+      "file": "warcraft-iii-reforged-2.png",
+      "name": "Warcraft III: Reforged",
+      "aliases": [
+        "Warcraft 3 Reforged A",
+        "Warcraft 3 Reforged B",
+        "Warcraft 3: Reforged",
+        "Warcraft III Reforged A",
+        "Warcraft III Reforged B"
+      ]
+    },
+    {
+      "file": "warhammer-40-000-dawn-of-war-ii.png",
+      "name": "Warhammer 40,000: Dawn of War II",
+      "aliases": [
+        "Dawn of War 2 Anniversary Edition",
+        "Dawn of War II Anniversary Edition",
+        "Warhammer 40,000 Dawn of War 2 - Anniversary Edition",
+        "Warhammer 40,000 Dawn of War II - Anniversary Edition",
+        "Warhammer 40,000: Dawn of War 2"
+      ],
+      "steamAppId": "15620"
+    },
+    {
+      "file": "warhammer-40-000-gladius-relics-of-war.png",
+      "name": "Warhammer 40,000: Gladius - Relics of War",
+      "aliases": [],
+      "steamAppId": "489630"
+    },
+    {
+      "file": "warhammer-40-000-boltgun.png",
+      "name": "Warhammer 40,000: Boltgun",
+      "aliases": [
+        "Boltgun",
+        "Warhammer 40K Boltgun"
+      ],
+      "steamAppId": "2005010"
+    },
+    {
+      "file": "watch-dogs.png",
+      "name": "Watch Dogs",
+      "aliases": [],
+      "steamAppId": "243470"
+    },
+    {
+      "file": "watch-dogs-2.png",
+      "name": "Watch Dogs 2",
+      "aliases": [
+        "Watch Dogs II"
+      ],
+      "steamAppId": "447040"
+    },
+    {
+      "file": "watch-dogs-legion.png",
+      "name": "Watch Dogs: Legion",
+      "aliases": [],
+      "steamAppId": "2239550"
+    },
+    {
+      "file": "we-who-are-about-to-die.png",
+      "name": "We Who Are About To Die",
+      "aliases": [
+        "We Are Who About to Die"
+      ],
+      "steamAppId": "973230"
+    },
+    {
+      "file": "we-happy-few.png",
+      "name": "We Happy Few",
+      "aliases": [],
+      "steamAppId": "320240"
+    },
+    {
+      "file": "wheelman.png",
+      "name": "Wheelman",
+      "aliases": []
+    },
+    {
+      "file": "white-day-a-labyrinth-named-school.png",
+      "name": "White Day: A Labyrinth Named School",
+      "aliases": [],
+      "steamAppId": "466130"
+    },
+    {
+      "file": "wigmund.png",
+      "name": "Wigmund",
+      "aliases": [
+        "Wingmud"
+      ],
+      "steamAppId": "1164690"
+    },
+    {
+      "file": "wigmund-2.png",
+      "name": "Wigmund",
+      "aliases": [
+        "Wingmud"
+      ],
+      "steamAppId": "1164690"
+    },
+    {
+      "file": "wo-long-fallen-dynasty.png",
+      "name": "Wo Long: Fallen Dynasty",
+      "aliases": [],
+      "steamAppId": "1448440"
+    },
+    {
+      "file": "wolfenstein-the-new-order.png",
+      "name": "Wolfenstein: The New Order",
+      "aliases": [
+        "Wolfenstein New Order"
+      ],
+      "steamAppId": "201810"
+    },
+    {
+      "file": "wolfenstein-the-old-blood.png",
+      "name": "Wolfenstein: The Old Blood",
+      "aliases": [],
+      "steamAppId": "350080"
+    },
+    {
+      "file": "workers-and-resources-soviet-republic.png",
+      "name": "Workers & Resources: Soviet Republic",
+      "aliases": [],
+      "steamAppId": "784150"
+    },
+    {
+      "file": "world-of-warcraft.png",
+      "name": "World of Warcraft",
+      "aliases": [
+        "World of Warcraft Forever",
+        "World of Warcraft Forever A"
+      ]
+    },
+    {
+      "file": "world-of-warcraft-2.png",
+      "name": "World of Warcraft",
+      "aliases": [
+        "World of Warcraft Forever",
+        "World of Warcraft Forever A"
+      ]
+    },
+    {
+      "file": "x-blades.png",
+      "name": "X-Blades",
+      "aliases": [],
+      "steamAppId": "7510"
+    },
+    {
+      "file": "xcom-enemy-unknown.png",
+      "name": "XCOM: Enemy Unknown",
+      "aliases": [
+        "XCOM"
+      ],
+      "steamAppId": "200510"
+    },
+    {
+      "file": "x-men-origins-wolverine.png",
+      "name": "X-Men Origins: Wolverine",
+      "aliases": [
+        "X-Men Wolverine",
+        "Xmen"
+      ]
+    },
+    {
+      "file": "yes-your-grace.png",
+      "name": "Yes, Your Grace",
+      "aliases": [],
+      "steamAppId": "1115690"
+    },
+    {
+      "file": "iracing-arcade.png",
+      "name": "iRacing Arcade",
+      "aliases": [],
+      "steamAppId": "3226450"
+    },
+    {
+      "file": "inzoi.png",
+      "name": "inZOI",
+      "aliases": [],
+      "steamAppId": "2456740"
+    },
+    {
+      "file": "indiana-jones-and-the-great-circle.png",
+      "name": "Indiana Jones and the Great Circle",
+      "aliases": [
+        "indiana jones great circle"
+      ],
+      "steamAppId": "2677660"
+    },
+    {
+      "file": "inscryption.png",
+      "name": "Inscryption",
+      "aliases": [],
+      "steamAppId": "1092790"
+    },
+    {
+      "file": "medal-of-honor-warfighter.png",
+      "name": "Medal of Honor: Warfighter",
+      "aliases": []
+    },
+    {
+      "file": "monsters-inc.png",
+      "name": "Monsters, Inc.",
+      "aliases": [
+        "Monsters Inc Scare Island"
+      ]
+    },
+    {
+      "file": "portal.png",
+      "name": "Portal",
+      "aliases": [],
+      "steamAppId": "400"
+    },
+    {
+      "file": "portal-2.png",
+      "name": "Portal 2",
+      "aliases": [
+        "Portal II"
+      ],
+      "steamAppId": "620"
+    },
+    {
+      "file": "art-of-rally.png",
+      "name": "art of rally",
+      "aliases": [
+        "art of rally Standard Edition"
+      ],
+      "steamAppId": "550320"
+    },
+    {
+      "file": "saw-the-video-game.png",
+      "name": "SAW: The Video Game",
+      "aliases": [
+        "SAW"
+      ]
+    }
+  ]
+}
