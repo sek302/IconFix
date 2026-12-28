@@ -15,7 +15,8 @@
 ![WPF](https://img.shields.io/badge/UI-WPF-5c2d91)
 ![AI assisted](https://img.shields.io/badge/AI--assisted-Claude-d97757)
 
-**[🌐 Website](https://sek302.github.io/IconFix/)**
+<a href="https://github.com/sek302/IconFix/releases/latest"><img src="docs/assets/btn-download.svg" alt="Download" width="210" height="52" /></a>&nbsp;&nbsp;
+<a href="https://sek302.github.io/IconFix/"><img src="docs/assets/btn-website.svg" alt="Website" width="210" height="52" /></a>
 
 <br />
 
