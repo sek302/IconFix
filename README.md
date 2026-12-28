@@ -111,6 +111,8 @@ IconFix is free and every feature is available to everyone. If you'd like to sup
 
 <div align="center">
 
+<a href="https://alternativeto.net/software/iconfix/about/?utm_source=badge&utm_medium=referral" target="_blank"><img src="https://alternativeto.net/static/badges/badge-wide-dark.svg" alt="IconFix | AlternativeTo" width="406" height="77"></a>
+
 Developed by **Selami Emir KAYMAKCI**
 
 </div>
