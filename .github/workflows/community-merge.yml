@@ -1,0 +1,42 @@
+name: Approve community icons
+
+# Manual: review the files on the community-pending branch, then run this workflow with the
+# file names (without extension) you approve, e.g. "123456-20261230145212, name-my-game-20261230150000".
+on:
+  workflow_dispatch:
+    inputs:
+      stems:
+        description: "Approved file names without extension, comma separated"
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch pending files
+        run: |
+          git fetch origin community-pending
+          mkdir -p /tmp/review
+          git archive origin/community-pending community-pending | tar -x -C /tmp/review
+      - name: Add approved icons
+        run: |
+          python3 scripts/community_merge.py /tmp/review/community-pending $(echo "${{ github.event.inputs.stems }}" | tr ',' ' ')
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="community-approved-$(date +%Y%m%d%H%M%S)"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add archive
+          git commit -m "Add approved community icons"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Add approved community icons" --body "Icons approved from the community-pending branch."
