@@ -5015,6 +5015,12 @@
       "name": "CODE VEIN",
       "aliases": [],
       "steamAppId": "678960"
+    },
+    {
+      "file": "world-league-football.png",
+      "name": "World League Football",
+      "aliases": [],
+      "steamAppId": "5484940"
     }
   ]
 }
