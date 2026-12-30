@@ -36,7 +36,10 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, re
-          marker = re.search(r'<!-- community-stem: ([A-Za-z0-9-]+) -->', os.environ.get('ISSUE_BODY', ''))
+          body = os.environ.get('ISSUE_BODY', '')
+          # Current format has a hidden marker; issues opened by the earlier notify version carry only a "File name" line.
+          marker = (re.search(r'<!-- community-stem: ([A-Za-z0-9-]+) -->', body)
+                    or re.search(r'File name: `([A-Za-z0-9-]+)`', body))
           answer = ''
           for line in os.environ.get('COMMENT_BODY', '').splitlines():
               text = line.strip()
