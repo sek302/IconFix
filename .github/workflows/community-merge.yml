@@ -1,12 +1,21 @@
-name: Approve community icons
+name: Review community icons
 
-# Manual: review the files on the community-pending branch, then run this workflow with the
-# file names (without extension) you approve, e.g. "123456-20261230145212, name-my-game-20261230150000".
+# Manual. Review the files on the community-pending branch, then run this workflow with the file names
+# (without extension), e.g. "123456-20261230145212, name-my-game-20261230150000".
+#  - approve: copies the icons into archive/, opens a pull request, and removes them from community-pending.
+#  - reject:  only removes the files from community-pending.
 on:
   workflow_dispatch:
     inputs:
+      action:
+        description: "approve or reject"
+        type: choice
+        options:
+          - approve
+          - reject
+        required: true
       stems:
-        description: "Approved file names without extension, comma separated"
+        description: "File names without extension, comma separated"
         required: true
 
 permissions:
@@ -14,8 +23,12 @@ permissions:
   pull-requests: write
 
 jobs:
-  merge:
+  review:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      STEMS: ${{ github.event.inputs.stems }}
+      ACTION: ${{ github.event.inputs.action }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,13 +38,10 @@ jobs:
           git fetch origin community-pending
           mkdir -p /tmp/review
           git archive origin/community-pending community-pending | tar -x -C /tmp/review
-      - name: Add approved icons
+      - name: Add approved icons and open pull request
+        if: env.ACTION == 'approve'
         run: |
-          python3 scripts/community_merge.py /tmp/review/community-pending $(echo "${{ github.event.inputs.stems }}" | tr ',' ' ')
-      - name: Open pull request
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
+          python3 scripts/community_merge.py /tmp/review/community-pending $(echo "$STEMS" | tr ',' ' ')
           branch="community-approved-$(date +%Y%m%d%H%M%S)"
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
@@ -40,3 +50,18 @@ jobs:
           git commit -m "Add approved community icons"
           git push origin "$branch"
           gh pr create --base main --head "$branch" --title "Add approved community icons" --body "Icons approved from the community-pending branch."
+      - name: Remove reviewed files from community-pending
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q -B pending origin/community-pending
+          removed=0
+          for stem in $(echo "$STEMS" | tr ',' ' '); do
+            if [[ "$stem" =~ ^[A-Za-z0-9-]+$ ]]; then
+              git rm -q --ignore-unmatch "community-pending/$stem.png" "community-pending/$stem.json" && removed=$((removed+1))
+            fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Remove reviewed community icons"
+            git push origin pending:community-pending
+          fi
