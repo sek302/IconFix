@@ -1,0 +1,40 @@
+name: Notify new community icon
+
+# Runs when the community service saves a new icon record on the community-pending branch.
+# Opens an issue assigned to the maintainer, which triggers a GitHub e-mail notification.
+on:
+  push:
+    branches:
+      - community-pending
+    paths:
+      - 'community-pending/*.json'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Open issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          files=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'community-pending/*.json')
+          for f in $files; do
+            stem=$(basename "$f" .json)
+            name=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['name'])" "$f")
+            platform=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['platform'])" "$f")
+            url="${{ github.server_url }}/${{ github.repository }}/blob/community-pending/community-pending/${stem}.png"
+            gh issue create --title "New community icon: ${name}" --assignee sek302 \
+              --body "A new icon was shared: **${name}** (${platform}).
+
+          File name: \`${stem}\`
+          Preview: ${url}
+
+          Review it, then run **Actions > Review community icons** with this file name to approve or reject it."
+          done
