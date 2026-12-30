@@ -5003,6 +5003,12 @@
       "name": "AI Limit",
       "aliases": [],
       "steamAppId": "2407270"
+    },
+    {
+      "file": "blasphemous-2-2.png",
+      "name": "Blasphemous 2",
+      "aliases": [],
+      "steamAppId": "2114740"
     }
   ]
 }
