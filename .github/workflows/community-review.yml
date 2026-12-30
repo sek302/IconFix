@@ -1,0 +1,91 @@
+name: Review community icon by comment
+
+# The repository owner approves or rejects a community icon by commenting "onay" or "red"
+# on the issue opened by community-notify.yml.
+#  onay: the icon is added to archive/ on main and removed from community-pending.
+#  red:  the icon is removed from community-pending.
+# The issue is closed afterwards. Only comments from the repository owner are accepted.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: community-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    if: >-
+      github.event.issue.user.login == 'github-actions[bot]' &&
+      github.event.comment.user.login == github.repository_owner &&
+      github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Decide
+        id: decide
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          python3 - <<'PY'
+          import os, re
+          marker = re.search(r'<!-- community-stem: ([A-Za-z0-9-]+) -->', os.environ.get('ISSUE_BODY', ''))
+          answer = ''
+          for line in os.environ.get('COMMENT_BODY', '').splitlines():
+              text = line.strip()
+              if not text or text.startswith('>'):
+                  continue
+              answer = re.sub(r'[^a-zA-Z]', '', text.split()[0]).lower() if text.split() else ''
+              break
+          action = {'onay': 'approve', 'red': 'reject'}.get(answer, '')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f"stem={marker.group(1) if marker else ''}\n")
+              out.write(f"action={action}\n")
+          PY
+      - name: Fetch pending files
+        if: steps.decide.outputs.action != '' && steps.decide.outputs.stem != ''
+        run: |
+          git fetch origin community-pending
+          mkdir -p /tmp/review
+          git archive origin/community-pending community-pending | tar -x -C /tmp/review
+      - name: Add icon to archive
+        if: steps.decide.outputs.action == 'approve' && steps.decide.outputs.stem != ''
+        env:
+          STEM: ${{ steps.decide.outputs.stem }}
+        run: |
+          python3 scripts/community_merge.py /tmp/review/community-pending "$STEM"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add archive
+          git commit -m "Add approved community icon ${STEM}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Remove from community-pending
+        if: steps.decide.outputs.action != '' && steps.decide.outputs.stem != ''
+        env:
+          STEM: ${{ steps.decide.outputs.stem }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q -B pending origin/community-pending
+          git rm -q --ignore-unmatch "community-pending/${STEM}.png" "community-pending/${STEM}.json"
+          if ! git diff --cached --quiet; then
+            git commit -m "Remove reviewed community icon ${STEM}"
+            git push origin pending:community-pending
+          fi
+      - name: Close issue
+        if: steps.decide.outputs.action != '' && steps.decide.outputs.stem != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTION: ${{ steps.decide.outputs.action }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          if [ "$ACTION" = "approve" ]; then msg="Approved and added to the archive."; else msg="Rejected and removed."; fi
+          gh issue close "$ISSUE" --repo "${{ github.repository }}" --comment "$msg"

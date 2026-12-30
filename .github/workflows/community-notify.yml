@@ -1,7 +1,8 @@
 name: Notify new community icon
 
 # Runs when the community service saves a new icon record on the community-pending branch.
-# Opens an issue assigned to the maintainer, which triggers a GitHub e-mail notification.
+# Opens an issue assigned to the maintainer (GitHub sends an e-mail) with a preview of the icon.
+# Reply "onay" to approve or "red" to reject; see community-review.yml.
 on:
   push:
     branches:
@@ -23,18 +24,14 @@ jobs:
       - name: Open issue
         env:
           GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
-          files=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'community-pending/*.json')
-          for f in $files; do
+          git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'community-pending/*.json' | while read -r f; do
             stem=$(basename "$f" .json)
+            [[ "$stem" =~ ^[A-Za-z0-9-]+$ ]] || continue
             name=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['name'])" "$f")
             platform=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['platform'])" "$f")
-            url="${{ github.server_url }}/${{ github.repository }}/blob/community-pending/community-pending/${stem}.png"
-            gh issue create --title "New community icon: ${name}" --assignee sek302 \
-              --body "A new icon was shared: **${name}** (${platform}).
-
-          File name: \`${stem}\`
-          Preview: ${url}
-
-          Review it, then run **Actions > Review community icons** with this file name to approve or reject it."
+            img="https://raw.githubusercontent.com/${REPO}/community-pending/community-pending/${stem}.png"
+            body=$(printf '<!-- community-stem: %s -->\nA new icon was shared for review.\n\n<img src="%s" width="128" height="128" alt="icon preview">\n\nName: %s\nPlatform: %s\nFile: `%s`\n\nReply with **onay** to add it to the archive or **red** to delete it.\n' "$stem" "$img" "$name" "$platform" "$stem")
+            gh issue create --repo "$REPO" --title "New community icon: ${name}" --assignee sek302 --body "$body"
           done
