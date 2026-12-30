@@ -52,7 +52,7 @@
 <p>Settings, the optional API key you enter, icons you upload, game name cache and log files are stored only on your computer in <code>%APPDATA%\SteamIconManager</code>. This data is never sent to the developer. You can delete it at any time by removing this folder.</p>
 <h2>3. Internet connections</h2>
 <p>To find icons and game names, IconFix sends only game names or game IDs to these services:</p>
-<ul><li>SteamGridDB (icon search, only if you enter your own API key)</li><li>Steam Store (game names)</li><li>Wikipedia (game names)</li><li>egdata.app, a public Epic games database (only the catalog ID of Epic games)</li><li>GitHub (IconFix Archive icons and app updates)</li></ul>
+<ul><li>SteamGridDB (icon search, only if you enter your own API key)</li><li>Steam Store (game names)</li><li>Wikipedia (game names)</li><li>egdata.app, a public Epic games database (only the catalog ID of Epic games)</li><li>GitHub (IconFix Archive icons and app updates)</li><li>The IconFix community service on Cloudflare (only if you choose to share an icon, see section 6)</li></ul>
 <p>These services may log technical data such as your IP address under their own privacy policies. Apart from what is listed in section 4, IconFix does not send any other information about you or your computer.</p>
 <h2>4. Anonymous usage statistics and error reports</h2>
 <p>IconFix 1.5.0 and later send the following anonymous information to the EU-hosted PostHog analytics service (eu.posthog.com), so we can see how many people use the app and which errors occur:</p>
@@ -61,11 +61,15 @@
 <p>You can turn this off at any time in the app under <strong>Settings &gt; Send anonymous usage statistics</strong>. You are informed about it once on first launch.</p>
 <h2>5. Feedback</h2>
 <p>If you choose to send feedback from the app, the message and any details you type into the form are delivered to the developer through a form service. Nothing is sent unless you submit the form.</p>
-<h2>6. Children</h2>
+<h2>6. Sharing icons with the community (optional)</h2>
+<p>IconFix lets you share an icon you uploaded with the IconFix community. This is off by default and only happens when you tick &ldquo;Also share new uploads with the community&rdquo; or right-click an icon and choose &ldquo;Share with community&rdquo;, after you confirm a notice.</p>
+<p>What is sent: the icon image (a 256 px PNG), the game name, the platform name and, for Steam games, the Steam App ID. Nothing else is sent: no account details, file paths, computer name or other personal data.</p>
+<p>How it is handled: the upload goes to a small service run by the developer on Cloudflare, which checks the file and saves it for review in the project&rsquo;s GitHub repository. The service keeps short-lived counters based on a one-way hash of your IP address to limit abuse; the address itself is not stored. Shared icons are reviewed by the developer. Approved icons become part of the public IconFix Archive on GitHub; rejected icons are deleted. Only share images you created or have the right to share. If you want a shared icon removed, contact the developer through the feedback form.</p>
+<h2>7. Children</h2>
 <p>IconFix does not knowingly collect any information from children.</p>
-<h2>7. Changes</h2>
+<h2>8. Changes</h2>
 <p>If this policy changes, the updated version will be published on this page with a new date.</p>
-<h2>8. Contact</h2>
+<h2>9. Contact</h2>
 <p>For questions, use the feedback form in the app or open an issue at <a href="https://github.com/sek302/IconFix">https://github.com/sek302/IconFix</a></p>
 </article></main>
 <footer><div class="wrap foot">
